@@ -1,0 +1,2241 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "<sub>文章编号 ：</sub> 1006-4079 <sub>（</sub>2021 <sub>）</sub> 04-0003-0<sub>6</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                123,
+                408,
+                140
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "物化探综合找矿方法在沙尔湖铜金矿勘查中的应用"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                105,
+                162,
+                870,
+                193
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "陈晓平，吴忠如，喻军敏（江西有色地质勘查五队<sub>，</sub> 江西九江 <sup>332000</sup>）"
+                    }
+                ]
+            },
+            "bbox": [
+                314,
+                218,
+                665,
+                260
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "摘 要：新疆哈密沙尔湖地区地势平坦 戈壁广布，找矿标志不明显，通过在沙尔湖铜金矿区运用地球物理勘查与地球化学勘查相结合的综合找矿方法，圈定了物化探异常区，经工程揭露<sub>、</sub>验证，取得了良好找矿效果，文章在此基础上对矿区找矿实践进行了系统的梳理，并总结了几点区内地球化学 地球物理找矿标志，旨在为同类型地区综合找矿提供借鉴"
+                    }
+                ]
+            },
+            "bbox": [
+                163,
+                282,
+                816,
+                359
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "关键词：卡拉塔格；化探；物探；综合找矿"
+                    }
+                ]
+            },
+            "bbox": [
+                163,
+                361,
+                477,
+                379
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "中图分类号：P618.2"
+                    }
+                ]
+            },
+            "bbox": [
+                164,
+                381,
+                314,
+                399
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "文献标志码：<sup>A</sup>"
+                    }
+                ]
+            },
+            "bbox": [
+                436,
+                381,
+                547,
+                399
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Application of Comprehensive Geophysical and Geochemical Prospecting Method in the Exploration of Shaerhu Copper-gold Deposit and its Prospecting Indicators"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                94,
+                423,
+                885,
+                460
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "CHEN Xiaoping, WU Zhongru, YU Junmin"
+                    }
+                ]
+            },
+            "bbox": [
+                329,
+                463,
+                648,
+                480
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(No.5 Geological Team of Jiangxi Nonferrous Metals Geological Exploration, Jiujiang 332000, China)"
+                    }
+                ]
+            },
+            "bbox": [
+                137,
+                482,
+                842,
+                499
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Abstract: The Hami Shaer Lake area in Xinjiang is flat and the Gobi is widespread, with no obvious signs of geological prospecting. Through the use of geophysical and geochemical surveys, a number of geophysical and geochemical anomalous areas have been delineated in this area, which have been revealed by trench exploration and verified by drilling, and good prospecting results have been achieved. On this basis, the geochemical and geophysical prospecting signs of the area are summarized, in order to better guide the prospecting of the prospecting area, and be of benefit to regional geological research."
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                501,
+                887,
+                614
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Key word: geochemical exploration; geophysical prospecting; comprehensive prospecting"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                617,
+                731,
+                634
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "新疆哈密卡拉塔格铜金矿整装勘查区位于新疆哈密南西<sup>130km</sup>处，是<sup>107</sup>个国家整装勘查区之一<sub>。</sub>自<sup>20</sup>世纪<sup>90</sup>年代中期土屋斑岩型铜矿被新疆地质矿产勘查开发局第一地质大队发现以来，相继在延东 黄土坡 红石 红海 梅岭发现一系列铜多金属矿床<sup>［1-</sup> <sup>5］</sup>本文叙述的沙尔湖铜金勘查区位于卡拉塔格铜金多金属矿整装勘查区东部，在该区运用地球化学勘查与地球物理勘查相结合的综合找矿方法，取得了良好找矿效果<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                651,
+                477,
+                828
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "<sup>1</sup> 区域地质背景"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                94,
+                837,
+                255,
+                858
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "勘查区大地构造位置地处于哈萨克斯坦板块与准噶尔板块交接部位，吐哈地块与秋格明塔什<sup>-</sup>黄山韧性剪切带之间，成矿区划定位于东天山头苏泉<sup>-</sup>大南湖古生代增生岛弧带北侧的卡拉塔格矿集区内<sub>。</sub>区域内出露地层为下泥盆统卡拉塔格组 大南湖组，上石炭统脐山组，中二叠统阿尔巴萨依组及下侏罗统三工河组<sup>［6］</sup>；区内断裂构造发育，构造行迹呈<sup>EW</sup><sub>、</sub><sup>NW</sup><sub>、</sub><sup>NNW</sup>向；岩浆活动强烈，以海西期侵入岩最为发育，岩性主要为花岗岩<sub>、</sub>花岗斑岩及次火山岩<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                868,
+                475,
+                885
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                500,
+                650,
+                887,
+                809
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "<sup>2</sup> 勘查区地质概况"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                502,
+                817,
+                689,
+                838
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "勘查区出露地层主要有下古生界奥陶系中统荒草坡群卡拉塔格组<sub>、</sub>上古生界泥盆系下统大南湖组"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                848,
+                887,
+                887
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "<sub>第</sub> 4 <sub>期</sub>2021 <sub>年</sub> 12 <sub>月</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                94,
+                89,
+                193,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "四川有色金属孟营子银多金属矿成矿条件及找究进展及存我国环境影响评价的研Sichuan Nonferrous Metals"
+                    }
+                ]
+            },
+            "bbox": [
+                371,
+                78,
+                576,
+                106
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3"
+                    }
+                ]
+            },
+            "bbox": [
+                847,
+                90,
+                863,
+                104
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "作者简介<sub>：</sub> 陈晓平 （<sup>1963-</sup> ），男，高级工程师<sub>。</sub> 主要从事地质矿产勘查及管理工作<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                898,
+                618,
+                914
+            ]
+        }
+    ],
+    [
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/04bba1226afb045576dd2726b71462dd66f45266cb9c5f954f473facc6791692.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图1 新疆哈密沙尔湖铜金矿勘查区地质简图"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                117,
+                123,
+                591,
+                480
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1-第四系上更新统新疆群 2-渐—中新统桃园组 3-下泥盆统大南湖组 4-中奥陶统荒草坡群大柳沟组上段 5-中奥陶统荒草坡群大柳沟组下段 6-花岗斑岩 7-斜长花岗岩 8-花岗闪长岩 9-闪长岩 10-石英闪长岩 11-英云闪长岩 <sub>；</sub> 1 2-英安岩 <sub>；</sub> 1 3-辉绿岩 <sub>；</sub> 1 4-辉长岩 <sub>；</sub> 1 5-地质界线 <sub>；</sub> 1 6-地层产状 <sub>；</sub> 1 7-实测断层 18-黄铁绢英岩化带及编号 19-施工槽探及编号 20-施工钻孔及编号和第四系上更新统新疆群<sup>［7</sup>（图<sup>］</sup> <sup>1</sup>）其中卡拉塔格组岩性属海相火山岩建造，属钙碱性系列岩石，以富钠为特征<sub>。</sub>依据岩性组合特征划分为两个岩性段，上段岩性为灰绿色玄武岩 安山岩，大致沿沙尔湖和沙西东一区两勘查区分布，下段岩性为灰绿<sup>-</sup>灰褐色安山岩 英安岩 凝灰岩 火山角砾岩 沉凝灰岩夹含砾岩屑砂岩，常见绿泥石化<sub>、</sub>绿帘石化<sub>、</sub>碳酸盐化<sub>、</sub>黄铁矿化，<sub>并伴有</sub>Cu Pb Zn Au<sub>等矿化</sub>［<sup>8-</sup> <sup>9</sup>］"
+                    }
+                ]
+            },
+            "bbox": [
+                110,
+                500,
+                584,
+                567
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/05317a15e425145dba94367ad66cb0e0b77bf551ea934a185d70a07a62ad7188.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图2 新疆哈密沙尔湖铜金矿勘查区Cu Pb Zn综合异常图"
+                    }
+                ],
+                "image_footnote": [
+                    {
+                        "type": "equation_inline",
+                        "content": "_ { 1 - \\mathrm { C u } } \\vec { \\pi }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "素异常等值线<sub>；</sub>2-Pb元素异常等值线 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "; 3 \\mathrm { - } \\mathrm { Z n } \\mathrm { \\vec { \\pi } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "素异常等值线"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                583,
+                578,
+                879
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                600,
+                122,
+                907,
+                319
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3 地球化学特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                600,
+                332,
+                764,
+                351
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3 1 区域地球化学特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                600,
+                361,
+                774,
+                379
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "根据区域<sup>1/20</sup>万化探成果，卡拉塔格矿集区属底坎尔—大南湖地球化学异常带 本区为<sup>Cu-Au-Zn</sup>等元素的高背景区，其中<sup>Cu</sup>元素含量起伏明显，分布不太均匀，在黄铁绢英岩中含量达<sup>450</sup>× <sup>11-</sup> <sup>6</sup>；勘查区<sub>石英闪长岩中</sub>Ag- Mn- Ga- Mo- V- Cu- Sr等元素含量高于克拉克值；二长花岗岩<sup>Sc-</sup>Cr- V- Yb- Sr- B<sub>等元素高于酸性岩中对应</sub><sub>元素丰度值，花岗斑岩</sub>Li- Sc- Cr- Cu- Zr-<sup>Y-Yb</sup>高于克拉克值"
+                    }
+                ]
+            },
+            "bbox": [
+                600,
+                387,
+                907,
+                583
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3 2 勘查区地球化学特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                600,
+                592,
+                791,
+                609
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "依据<sup>1:10000</sup>高密度岩屑地球化学测 量成果，区内岩屑地球化学异常分为<sup>Cu</sup><sub>、</sub> Pb<sub>、</sub>Zn<sub>类，</sub>Au<sub>、</sub>Ag<sub>、</sub>As<sub>、</sub>Sb<sub>类和</sub>Cr- Ni- Co<sub>类。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                600,
+                618,
+                905,
+                675
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>1</sup>）<sup>Cu</sup>类异常：多呈不规则面状，分布于勘查区西部的花岗斑岩<sub>、</sub>花岗闪长岩以及英云闪长岩<sub>、</sub>二长花岗岩的内外接触带上，主要分布于高磁异常降低区的火山岩地层中（<sup>H7</sup>组合异常）<sub>。</sub>其次呈带状分布于近东西向（<sup>H6</sup>组合异常带），与基性—超基性<sup>(Cr</sup><sub>、</sub><sup>Ni</sup><sub>、</sub><sup>Co</sup>异常<sup>)</sup>岩带吻合<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                600,
+                677,
+                905,
+                814
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>2</sup>）<sup>Au</sup>类异常：主要分布于勘查区中南部的中奥陶统卡拉塔格组地层中，多呈北西向（<sup>H8</sup>组合异常）北东向（<sup>H10</sup>组合异常）分布，受构造控制明显 尤其是北西向断裂构造是区内主要的控岩控矿构造，地表往往出现强硅化蚀变褪色带"
+                    }
+                ]
+            },
+            "bbox": [
+                600,
+                816,
+                905,
+                913
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                136,
+                91,
+                152,
+                102
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "物化探综合找矿方法在沙尔湖铜金矿勘查中的应用"
+                    }
+                ]
+            },
+            "bbox": [
+                337,
+                90,
+                677,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 4 期"
+                    }
+                ]
+            },
+            "bbox": [
+                850,
+                90,
+                904,
+                104
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                92,
+                122,
+                342,
+                138
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>3</sup>） "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { C r } { , } \\mathrm { N i } { , } \\mathrm { C o }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "类异常：主要呈带状近东西向（<sup>H6</sup>组合异常带）展布，受断裂构造控制，反映出基性<sup>-</sup>超基性岩带的特征<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                143,
+                475,
+                199
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "综上所述，区内各类组合异常特征反映出铜（矿）类异常受侵入岩 火山—次火山岩及断裂构造复合控制，金（矿）类异常受多期次的断裂构造控制 而<sup>Cr</sup><sub>、</sub><sup>Ni</sup><sub>、</sub><sup>Co</sup>类异常则反映出基性—超基性岩带的特征，故推测其断裂深部可能有隐伏的基性岩体存在"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                201,
+                475,
+                299
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "4 地球物理特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                92,
+                313,
+                255,
+                332
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "4 1 磁性特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                92,
+                348,
+                198,
+                364
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "勘查区具磁性的火山岩<sub>、</sub>侵入岩如（表<sup>1</sup>）所示<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                127,
+                375,
+                458,
+                391
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/046bbefa74c98d65614db67387f5d5aad121ca3dba9cc37b55fd4343452eae21.jpg"
+                },
+                "table_caption": [
+                    {
+                        "type": "text",
+                        "content": "表1 岩石磁性参数表"
+                    }
+                ],
+                "table_footnote": [],
+                "html": "<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">岩石名称</td><td colspan=\"2\">K (10-x 4n ·SD</td><td colspan=\"2\">Jr(x 10-³A/m)</td><td rowspan=\"2\">块数</td></tr><tr><td>变化范围</td><td>均值</td><td>变化范围</td><td>均值</td></tr><tr><td>1</td><td>凝灰岩</td><td>1~101</td><td>81</td><td>1~21</td><td>7</td><td>30</td></tr><tr><td>2</td><td>英安岩</td><td>1~89</td><td>63</td><td>5.7~25</td><td>11</td><td>13</td></tr><tr><td>3</td><td>安山质英安岩</td><td>34~187</td><td>89</td><td>18~32</td><td>28</td><td>17</td></tr><tr><td>4</td><td>硅化霏细岩</td><td>2~12</td><td>11</td><td>2~13</td><td>9</td><td>5</td></tr><tr><td>5</td><td>二长花岗岩</td><td>15~992</td><td>305</td><td>50~220</td><td>96</td><td>20</td></tr><tr><td>6</td><td>花岗闪长岩</td><td>160～4202</td><td>4044</td><td>327~1766</td><td>441</td><td>15</td></tr><tr><td>7</td><td>闪长玢岩</td><td>869~2407</td><td>1761</td><td>250~750</td><td>346</td><td>25</td></tr><tr><td>8</td><td>角闪石闪长岩</td><td>311~8745</td><td>4688</td><td>261~3750</td><td>875</td><td>30</td></tr><tr><td>9</td><td>安山岩</td><td>236~1563</td><td>1022</td><td>420～820</td><td>519</td><td>28</td></tr><tr><td>10</td><td>绿长岩</td><td>614~3875</td><td>3256</td><td>645~2378</td><td>768</td><td>31</td></tr><tr><td>11</td><td>岗斑辉绿岩</td><td>2146~2394</td><td>2425</td><td>286～2011</td><td>395</td><td>24</td></tr><tr><td>12</td><td>玄武岩</td><td>5679~6009</td><td>5875</td><td>260～1500</td><td>865</td><td>29</td></tr><tr><td>13</td><td>蚀变玄武岩</td><td>133~1215</td><td>467</td><td>156~1986</td><td>247</td><td>33</td></tr><tr><td>14</td><td>安山质玄武岩</td><td>300～420</td><td>360</td><td>550~1800</td><td>717</td><td>27</td></tr><tr><td>15</td><td>黄铜矿石</td><td>4~20</td><td>14</td><td>16~231</td><td>21</td><td>5</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                94,
+                410,
+                473,
+                703
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>1</sup>）具微磁性的为英安岩<sub>、</sub>安山质英安岩<sub>。</sub>它们 的感应磁化强度为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 { \\sim } 1 8 7 { \\times } ~ 1 0 ^ { - 6 } { \\times } ~ 4 \\Pi ~ \\cdot \\mathrm { S I }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，剩余磁化强 度为<sup>5</sup> "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": ". 7 { \\sim } 3 2 { \\times } 1 0 ^ { - 3 } \\mathrm { A / m } _ { \\odot }"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                711,
+                475,
+                768
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>2</sup>）二长花岗岩具弱磁性，<sup>κ</sup>值为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "3 0 5 \\times \\ 1 0 ^ { - 6 } \\times"
+                    },
+                    {
+                        "type": "text",
+                        "content": "4л ·SI<sub>，</sub>Jr<sub>值为</sub> "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "9 6 \\times 1 0 ^ { - 3 } \\mathrm { A / m } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，为英安岩的<sup>2~5</sup>倍，可在无磁性背景下形成低值异常<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                770,
+                473,
+                827
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>3</sup>）闪长岩具中等磁性，<sup>κ</sup>值和<sup>Jr</sup>值均达到二长花岗岩的<sup>3</sup>倍以上，两者在相邻地段出现，具一定规模可形成可区分的不同异常<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                830,
+                475,
+                885
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>4</sup>）玄武岩和安山岩为本区中强磁性的岩石，<sup>κ</sup>值达到 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 0 0 \\times ~ 1 0 ^ { - 6 } \\times ~ 4 \\Omega"
+                    },
+                    {
+                        "type": "text",
+                        "content": "·<sup>SI</sup>以上，是英安岩的<sup>20</sup>倍，可形成相对高值异常<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                131,
+                889,
+                468,
+                907
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                502,
+                122,
+                884,
+                159
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "综上所述，本区存在着各类侵入岩<sub>、</sub>火山岩的磁异常，依其分布规模，强度大小，构造排列所呈现的不同特征而被识别<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                162,
+                887,
+                219
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "根据勘查区实施<sup>1:10000</sup>地面高精度磁测成果，第四系地层和泥盆系碎屑岩地层不具磁性，在<sup>ΔT</sup>⊥等值线平面图上勘查区东南角和北东区呈现负磁背景，具磁性的岩石是各种火山岩和侵入岩，英安岩<sub>、</sub>安山质英安岩<sub>、</sub>二长花岗岩具弱磁性；闪长岩类具中等磁性；安山岩和玄武岩具中强磁性<sub>。</sub>故本区主要各类中酸性 中性 基性火山岩和侵入岩均可在磁测<sup>ΔT</sup>图上显示得以圈定 与中酸性火山岩相关，经矿化热液活动改造的低值磁异常区，如显示为中低电阻率 高极化率区则为找矿有利地段 由于岩体的分布受构造控制，本区由各类岩体引起的串珠状磁异常的带状分布，显示了控岩构造的磁场特征<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                223,
+                887,
+                458
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "42 勘查区布格重力场特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                502,
+                468,
+                710,
+                485
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "勘查区内布格重力场总体分布是南西低北东高，西南部最低达<sup>-</sup> <sup>10g</sup>·<sup>u</sup>，而东北部重力最高达 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "2 0 { \\mathrm { g } } { \\cdot } { \\mathrm { u } } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中部为宽缓的过渡带，只在近东北部重力高时，异常的梯度变大，重力场梯度带呈北西向展布，基本反映了区内北西向控岩和控矿构造特征<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                495,
+                887,
+                592
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "整个测区大体分成北东<sub>、</sub>南西两个区段<sub>。</sub>北东区段，重力场成缓坡状，重力值从南西侧的<sup>0~1g</sup>·<sup>u</sup>逐步向北东升高到 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "2 0 { \\mathrm { g } } { \\cdot } { \\mathrm { u } } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，直至测区东部出现了重力高<sub>。</sub>南西区段，以西南角的未封闭的重力低为中心，向北东成半弧形分布三个重力高<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                594,
+                887,
+                691
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "根据本区岩石密度由酸性到基性逐渐变大的特点，北东段的火山岩及次火山岩，由南西侧的中酸性逐渐向北东侧的中基性到基性过渡 而南西段，西南角的重力低推测是隐伏的偏酸性的隐伏岩体引起，而成半弧形分布的三个重力高，则是偏中性的火山岩<sub>或次火山岩引起。共划分</sub>G1<sub>、</sub>G2<sub>、</sub>G3<sub>、</sub>G4<sub>、</sub>G5<sub>、</sub>G6<sub>、</sub>G7七个局部重力异常，异常是由中基性岩体<sub>、</sub>火山岩或铜矿化引起的<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                500,
+                693,
+                887,
+                851
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "43 激电中梯异常特征"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                502,
+                861,
+                677,
+                878
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "测定数据表明（表<sup>2</sup>），花岗岩，安山岩极化率测定<sup>η</sup>值均小于<sup>8%</sup><sub>。</sub>英安岩极化率为<sup>2.5%</sup>，含磁铁矿安<sub>山岩为极化率</sub>6.7%~21.7%<sub>，矿石极化率达</sub>28%~64%<sub>，</sub>矿化岩石的极化率是围岩的<sup>2~5</sup>倍，可形成明显的视极化率异常<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                537,
+                888,
+                887,
+                905
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 4 期"
+                    }
+                ]
+            },
+            "bbox": [
+                94,
+                90,
+                147,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "物化探综合找矿方法在沙尔湖铜金矿勘查中的应用"
+                    }
+                ]
+            },
+            "bbox": [
+                319,
+                90,
+                658,
+                104
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5"
+                    }
+                ]
+            },
+            "bbox": [
+                847,
+                91,
+                863,
+                104
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                109,
+                122,
+                494,
+                199
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/4070c76d721724d15cf9c15ad100df619c182d17c7d380d4a01673c114752c7b.jpg"
+                },
+                "table_caption": [
+                    {
+                        "type": "text",
+                        "content": "表2 岩（矿）石电性参数表"
+                    }
+                ],
+                "table_footnote": [],
+                "html": "<table><tr><td rowspan=\"2\">岩(矿石名称</td><td colspan=\"2\">极化率(%</td><td colspan=\"2\">电阻率(·m</td><td rowspan=\"2\">测定数 量</td></tr><tr><td>变化范围</td><td>均值</td><td>范围</td><td>均值</td></tr><tr><td>凝灰岩</td><td>1.6~6.1</td><td>3.4</td><td>388~2035</td><td>1137</td><td>30</td></tr><tr><td>矿化凝灰岩</td><td>17~49</td><td>38</td><td>297~3675</td><td>1195</td><td>30</td></tr><tr><td>英安岩</td><td>2.3~9.8</td><td>4.7</td><td>3728~4953</td><td>4705</td><td>32</td></tr><tr><td>花岗岩</td><td>1.1~1.54</td><td>1.43</td><td>1572~1580</td><td>1579</td><td>31</td></tr><tr><td>安山岩</td><td>2.45~7.92</td><td>4.8</td><td>325~2750</td><td>1766</td><td>16</td></tr><tr><td>安山玢岩</td><td>1.85~7.92</td><td>4.0</td><td>516~2232</td><td>1600</td><td>12</td></tr><tr><td>含磁铁矿安山岩</td><td>6.7~21.7</td><td>19.8</td><td>8978~15956</td><td>14841</td><td>10</td></tr><tr><td>矿化安山岩</td><td>7.92~28.7</td><td>15.9</td><td>230～5454</td><td>4252</td><td>10</td></tr><tr><td>闪长岩(矿化</td><td>8.72~22.1</td><td>17.8</td><td>825~2450</td><td>1866</td><td>25</td></tr><tr><td>玄武岩</td><td>3.7~11.7</td><td>6.5</td><td>3978~7956</td><td>6478</td><td>32</td></tr><tr><td>辉绿岩</td><td>1.7~2.8</td><td>2.5</td><td>3178～4956</td><td>3478</td><td>33</td></tr><tr><td>脉岩</td><td>2.5~13.7</td><td>11.2</td><td>2178~6956</td><td>4644</td><td>8</td></tr><tr><td>黄铜矿石</td><td>28~49</td><td>40.8</td><td>236~895</td><td>741</td><td>15</td></tr><tr><td>富矿体标本</td><td>37~64</td><td>56.0</td><td>20~50</td><td>32</td><td>32</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                114,
+                218,
+                492,
+                493
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "黄铜矿石的电阻率最低，矿（化）体电阻率为"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 3 0 { \\sim } 7 4 1 \\Omega \\ { \\cdot } \\mathrm { m } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，其次是花岗斑岩和安山玢岩电阻率小于 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "2 0 0 0 \\Omega \\cdot \\mathrm { m } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，英安岩的电阻率在<sup>3</sup> "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "7 0 0 { \\sim } 5 0 0 0 \\Omega \\cdot \\mathrm { m } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "安山岩的电阻率在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 6 0 0 \\Omega \\cdot _ { \\mathrm { { m } } } \\mathfrak { V } ."
+                    },
+                    {
+                        "type": "text",
+                        "content": "上 且视电阻率低值异常区与中高极化率异常相吻合，是矿化体及构造破碎带区域 所以，根据岩矿石的电性参数，确定低视电阻率 中高极化率异常区为成矿有利地段"
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                498,
+                495,
+                596
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                521,
+                122,
+                905,
+                159
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "激电异常总体显示强度不高，但由于背景值低，低缓异常尚较清晰，勘查区内由西向东共圈出<sup>7</sup>个中高极化率 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathfrak { h }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "s<sub>）异常（</sub>JD3- JD7<sub>、</sub>JD9- JD10<sub>），详见图</sub>3<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                521,
+                163,
+                905,
+                220
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>1</sup>）<sup>JD3</sup>和<sup>JD5</sup>可能反映是与铜有关的矿化或蚀 变引起的<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                521,
+                223,
+                907,
+                258
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>2</sup>）<sup>JD4</sup>异常位于低磁低阻区，推测为具铜矿化的酸性火山岩分布区<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                521,
+                261,
+                907,
+                298
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>3</sup>）<sup>JD6</sup>异常带所处部位磁场正负变化剧烈具跳跃级磁异常特点，又位于重力梯度带及重力高值区，异常东面零星出露集块熔岩，北面玄武岩中杏仁体包裹见黄铜矿，有些地段偶见次生富集辉铜矿，北部为<sup>Cr</sup><sub>、</sub><sup>Ni</sup><sub>、</sub><sup>Co</sup>组合异常，重力高与基性岩有关，激电异常和铜锌异常与硫化物有关，低磁与热液蚀变有关，推测该地段为重要找矿远景区"
+                    }
+                ]
+            },
+            "bbox": [
+                519,
+                302,
+                907,
+                437
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>4</sup>）<sup>JD7</sup>异常对应<sup>Zn</sup>元异常，其边缘对应多个<sup>Cu</sup>元 素异常峰值，亦对应中低跳跃级磁力异常和中低电 阻率区域，异常整体位于北西向重力梯度带东侧中高 重力异常拐变部位<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                519,
+                441,
+                907,
+                516
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>5</sup>）<sup>JD9</sup>异常常处于磁场降低区，有<sup>Au</sup><sub>、</sub><sup>Zn</sup><sub>、</sub><sup>As</sup><sub>、</sub><sup>Sb</sup> 等岩屑地球化学异常，为寻找金<sup>(</sup>锌<sub>、</sub>铜<sup>)</sup>矿提供参考， 异常需进一步查证<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                521,
+                520,
+                905,
+                576
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>6</sup>）<sup>JD10</sup>异常面积和幅度小，找矿意义不大<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                561,
+                579,
+                875,
+                597
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/960cf921e76723f2bef23ee797216fa6e6622efdba3db6380ca8fff9e331275c.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图3 新疆哈密沙尔湖铜金矿勘查区激电中梯视电阻率等值线图"
+                    }
+                ],
+                "image_footnote": [
+                    {
+                        "type": "text",
+                        "content": "1-探矿权边界<sub>；</sub>2-极化率等值线及视极化率标注值(单位%） <sub>；</sub>3-极化率异常编号"
+                    }
+                ]
+            },
+            "bbox": [
+                115,
+                610,
+                625,
+                878
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "5 工程验证"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                635,
+                607,
+                756,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2009~2013年，在物化探勘查圈定的综合异常基础上施工了<sup>7</sup>条槽探揭露<sup>6</sup>处含铜黄铁绢云岩化带，主要分布于勘查区南西部<sub>、</sub>北部<sub>。</sub>矿化主要赋存在蚀变凝灰岩和角砾凝灰岩中<sub>。</sub>由于勘查区地处戈壁荒漠，距离城市较远，无法快速获得化验分析数据，因此对槽使用便携式快速分析仪提前分析，依据快速分析结果在探槽中布设基本分析样<sub>。</sub>此外，对矿化蚀变带及激电中梯异常施工了<sup>5</sup>个钻孔进行深部验证（表<sup>3</sup>），在深部发现了黄铜矿 闪锌矿等原生矿体（图<sup>4</sup>）此证实了在沙尔湖铜金矿勘查区利用地球物理 地球化学先行，槽探 钻探揭露 验证的综合找矿方法是合理的<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                633,
+                638,
+                907,
+                914
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6"
+                    }
+                ]
+            },
+            "bbox": [
+                134,
+                91,
+                152,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "物化探综合找矿方法在沙尔湖铜金矿勘查中的应用"
+                    }
+                ]
+            },
+            "bbox": [
+                337,
+                90,
+                677,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 4 期"
+                    }
+                ]
+            },
+            "bbox": [
+                848,
+                90,
+                904,
+                104
+            ]
+        }
+    ],
+    [
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/01261808d3f4342d4769d767b66dfd3a4e80884aca9dd30c1182ea46186fa455.jpg"
+                },
+                "table_caption": [
+                    {
+                        "type": "text",
+                        "content": "表3 激电测深异常特征与钻孔验证情况一览表"
+                    }
+                ],
+                "table_footnote": [],
+                "html": "<table><tr><td></td><td></td><td>验证钻孔 异常编号钻孔位置激电扫面异常特征</td><td>激电测深特征点极化率特 征</td><td>激电测深特征点电阻率特征</td><td>见矿情况</td></tr><tr><td>ZK18701</td><td>JD4</td><td>处北西向JD4异常东面边缘 部，  $\\cap \\ { \\mathrm { s } } { = } 1 . 0 \\% \\ { \\mathrm { s } } { \\mathrm { \\rho } } \\ { \\mathrm { s } } { = } 2 8 3 \\Omega \\ { \\cdot } { \\mathrm { m } }$ </td><td>当极距  $\\mathrm { \\Delta A B } / 2 { = } 1 0 0 \\mathrm { \\Omega } . 5 0 0 \\mathrm { m } \\mathrm { H } \\mathrm { f }$  极化率分别为7.27%、 10.44%</td><td>当极距  $\\mathrm { \\ A B } / 2 { = } 1 0 0 \\ldots 5 0 0 \\mathrm { m } \\mathbb { H }$  阻率  $\\begin{array} { c } { { 5 \\mathbf { \\hat { y } } \\mathbf { \\hat { y } } \\mathbf { \\hat { y } } \\mathbf { I } \\mathbf { J } \\mathbf { J } 2 2 3 \\Omega \\cdot \\mathbf { m } , } } \\\\ { { 3 3 4 \\Omega \\cdot \\mathbf { m } } } \\end{array}$ </td><td>电见有18条铜矿化带；5 条铜矿体,平均 0.536%,最高3.39%</td></tr><tr><td>ZK17701</td><td>JD4</td><td>处激电异常JD4北西向异常 带，n  ${ \\mathrm { s } } { = } 1 . 4 \\% \\cdot \\rho \\ { \\mathrm { s } } { = } 3 0 6 \\Omega \\cdot { \\mathrm { m } }$ </td><td>当极距AB/2=140、500m时， 极化率为1%、3.74%</td><td>当极距  $\\mathrm { A B } / 2 { = } 1 4 0 \\setminus 5 0 0 \\mathrm { m } \\emptyset$  电 阻率分别为265Ωm、 299Ω·m</td><td>见有5条铜矿化带;1 条铜矿体，0.995%</td></tr><tr><td>ZK16701</td><td>JD3</td><td>处近等轴状激电异常JD3的东 侧,n s=2.2%、p s=467Ω ·m</td><td>当极距AB/2=140、500m时， 极化分别率1.92%、2.16%。 (在20000点/16700线测点时 为1.81%~8.73%</td><td>当极距  $\\mathrm { A B } / 2 { = } 1 4 0 \\setminus 5 0 0 \\mathrm { m } \\emptyset$  ，电 阻率分别为403Ω·m、 474Ω·m; (在20000点/16700 线测点时为390Ω·m 446Ω·m</td><td>见有13条铜矿化带;2 条铜矿体，0.63%、 1.04%</td></tr><tr><td>ZK18604</td><td>JD4</td><td>处激电异常JD4的西面异常带 中  $\\mid \\boldsymbol { \\eta } \\mathrm { \\ s = 1 . 3 \\% , \\rho \\Omega s = 2 6 0 \\Omega \\cdot \\mathrm { m } }$ </td><td>当极距AB/2=140、500m时，当极距 极化率分别为1.42%～ 1.88%</td><td> $\\mathrm { A B } / 2 { = } 1 4 0 \\setminus 5 0 0 \\mathrm { m } \\emptyset$  电 阻率分别为226Ω·m、  $3 5 8 \\Omega \\cdot \\mathrm { m }$ </td><td>见3条锌矿化带;11条 铜矿化带</td></tr><tr><td>ZK19301</td><td>JD7</td><td>处激电异常JD7异常带的西面 边缘，  $\\cap \\ \\mathrm { s } { = } 1 . 0 \\% \\ \\mathrm { . } \\rho \\ \\mathrm { s } { = } 3 0 0 \\Omega \\ \\cdot \\mathrm { m }$ </td><td>当极距  $\\mathrm { A B } / 2 { = } 1 0 0 \\setminus 5 0 0 \\mathrm { m � } ,$  极化率分别为1.28%、3.68%</td><td>当极距  $\\mathrm { A B } / 2 { = } 1 0 0 \\mathrm { m } . 5 0 0 \\mathrm { m } \\mathbb { H } .$  电阻率分别为399Ω·m、  $3 8 0 \\Omega \\cdot \\mathrm { m }$ </td><td>见1条铜矿体, 0.806%;局部见镜铁 矿</td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                94,
+                140,
+                884,
+                418
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                92,
+                431,
+                473,
+                467
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/9c44922015df96d71e14e7a09d789937f01ad4405bf127cf45865a0b8634013d.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                95,
+                474,
+                282,
+                577
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/82e41f323b3cb64ab81131d7d7a67bd0f1224f09cd938dc14f6caa706179114d.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                287,
+                473,
+                473,
+                577
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/43f59a4003d39c963a992becc990ba9c3f1693d4ff8e370d698f929801c46b5c.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                95,
+                581,
+                280,
+                682
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/ff514e5d3cfac42225199c8e90bbd5534ed1f316a53222c37e0e28dcb0cb8017.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图4 沙尔湖铜金多金属勘查区验证孔矿石类型及镜下特征<sub>a</sub>-石英大脉热液型矿石 b-细脉浸染状矿石 <sub>c</sub>-黄铜矿 黄铁矿镜下特征 d-闪锌矿 方铅矿 黄铁矿以及黄铜矿镜下特征"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                289,
+                581,
+                472,
+                684
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "6 找矿标志"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                92,
+                741,
+                211,
+                760
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>1</sup>）岩屑地球化学<sup>Cu</sup>等异常是寻找铜矿床隐伏 矿体的直接标志，越靠近含矿部位，其异常含量值愈 高，<sup>Cu</sup><sub>、</sub><sup>Au</sup>以及<sup>Zn</sup><sub>、</sub><sup>As</sup><sub>、</sub><sup>Pb</sup>等多元素组合是寻找铜矿 床地球化学元素组合标志<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                771,
+                475,
+                848
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>2</sup>）高极化率<sup>(</sup>中梯扫面<sup>ηs>1%,</sup>激电测深<sup>ηs>3%</sup> 且中等电阻率<sup>ρ</sup> "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathbf { s } { = } \\pm \\ 3 0 0 \\Omega"
+                    },
+                    {
+                        "type": "text",
+                        "content": "·<sup>m)</sup>的激电异常是寻找地表<sub>、</sub> 中浅部（埋深小于<sup>300m</sup>）原生硫化物矿体的异常标"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                851,
+                475,
+                909
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "志<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                431,
+                534,
+                447
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>3</sup>）等轴状磁异常<sub>、</sub>环形磁异常<sub>、</sub>串珠状磁异常可圈定磁性地质体及火山机构或断裂构造；中弱磁异常（ "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathtt { ( 2 5 n T \\sim 1 0 0 n T }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "能划分蚀变矿化带或赋矿围岩范围，利用磁测能达到间接找矿目的<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                449,
+                887,
+                527
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>4</sup>）等轴状重力高异常能圈定中基性岩体；等轴状重力低异常能圈定隐伏的酸性岩体或火山机构；重力场的梯度带能推测断裂构造或圈定不同岩体边界<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                530,
+                887,
+                587
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>5</sup>）弱高重力异常<sub>、</sub>磁测异常的中低值带以及铜 含量高背景区中的<sup>Cu</sup><sub>、</sub><sup>Zn</sup><sub>、</sub><sup>Pb</sup><sub>、</sub><sup>Au</sup>组合异常是寻找铜 金矿床重要的物化探异常综合找矿标志<sup>［10］</sup><sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                589,
+                887,
+                646
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "7 结论"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                504,
+                656,
+                579,
+                677
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "通过在沙尔湖铜金矿区实施<sup>“</sup>物化探<sup>+”</sup>的综合找矿方法，证实了化探综合异常区与低磁场值<sub>、</sub>低电阻率 中高极化率和高重力异常相吻合的地段，是矿化的有利地段，且经工程揭露<sub>、</sub>验证，发现了多个矿（化）体，此说明<sup>“</sup>物化探<sup>+”</sup>的综合方法在同类型勘查区地质找矿具有一定实践意义<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                502,
+                687,
+                887,
+                805
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "参考文献："
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                504,
+                822,
+                583,
+                838
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1 王云峰，陈华勇，肖兵<sup>,</sup>等<sup>.</sup>新疆东天山地区土屋和延东铜 矿床斑岩<sup>-</sup>叠加改造成矿作用［<sup>J</sup>］<sup>.</sup>矿床地质<sup>.2016,31</sup>（<sup>1</sup>）<sup>:</sup> 51- 68."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                843,
+                885,
+                893
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（下转第35页）"
+                    }
+                ]
+            },
+            "bbox": [
+                779,
+                897,
+                884,
+                914
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 4 期"
+                    }
+                ]
+            },
+            "bbox": [
+                94,
+                90,
+                147,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "物化探综合找矿方法在沙尔湖铜金矿勘查中的应用"
+                    }
+                ]
+            },
+            "bbox": [
+                319,
+                90,
+                658,
+                104
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7"
+                    }
+                ]
+            },
+            "bbox": [
+                847,
+                91,
+                863,
+                104
+            ]
+        }
+    ],
+    [
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/e1cbaddbcc69aed57d999ccd2601183722686ccda918c719b170c2c0c3382526.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图13 合金金相<sub>：</sub> （a）球磨<sub>；</sub> （b）气流粉碎分级"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                109,
+                123,
+                453,
+                218
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3 结论"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                92,
+                247,
+                169,
+                267
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>1</sup>）蓝色氧化钨经过球磨后，多晶团聚颗粒得到破碎，粒度下降，氧化钨粒度分布变宽，以此原料制备的钨粉和<sup>WC</sup>团聚减少，分布变得集中，粒度分布<sup>D50</sup><sub>、</sub><sup>D90</sup>从氧化钨<sub>、</sub>钨粉到碳化钨呈现逐步下降的趋势，最终产品的分散性和均匀性最好，对比不同的原料则以较细的氧化钨制备的<sup>WC</sup>分散性和均匀性最好<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                278,
+                475,
+                415
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>2</sup>）采用高速搅拌设备对钨粉进行处理可以使钨粉粒度分布更集中，松装密度增加<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                417,
+                473,
+                454
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>3</sup>）<sup>WC</sup>经过气流粉碎分级处理后，比表面增大，粒度下降，亚晶尺寸大幅下降，团聚颗粒减少，粉末均匀性提高，以此原料制备的合金样品具有均匀性好，粗大晶粒少的优点<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                457,
+                473,
+                534
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（<sup>4</sup>）三种粉末分散方式的效果比较：<sup>WC</sup>气流粉碎分级不仅能够分散松散型团聚颗粒，也对粉末中的致密型大颗粒有较好的破碎作用，而氧化钨球磨和钨粉高速搅拌主要是对松散型团聚颗粒的分散<sub>。</sub>"
+                    }
+                ]
+            },
+            "bbox": [
+                92,
+                537,
+                475,
+                614
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（上接第7页）"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                95,
+                716,
+                189,
+                732
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［2 付明禄<sup>,</sup>许强奋<sup>,</sup>曾阳<sup>,</sup>等<sup>.</sup>哈密黄土坡铜锌矿地质特征及 <sub>找矿方法探讨［</sub>J<sub>］</sub>. <sub>新疆地质</sub>. 2010, 28<sub>（</sub>3<sub>）</sub>: 260- 266."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>3</sup>］ 陈添乐<sup>,</sup>王书来<sup>,</sup>张瑞<sup>,</sup>等<sup>.</sup>新疆红石铜矿构造控矿规律与 <sub>成矿预测［</sub>J<sub>］</sub>. <sub>矿产勘查</sub>. 2015, 6<sub>（</sub>6<sub>）</sub>: 661- 666."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［4 黄健瀚<sup>,</sup>陈华勇<sup>,</sup>韩金生<sup>,</sup>等<sup>.</sup>新疆东天山卡拉塔格红海 <sup>VMS</sup>铜锌矿床蚀变与矿化时空分布特征［<sup>J</sup>］<sup>.</sup>地球化学<sup>.</sup> 2016, 45<sub>（</sub>6<sub>）</sub>: 582- 600."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［5 于明杰<sup>,</sup>王京彬<sup>,</sup>毛启贵<sup>,</sup>等<sup>.</sup>新疆东天山卡拉塔格矿集区 梅岭铜锌<sup>(</sup>金<sup>)</sup>矿床成矿流体特征及地质意义［<sup>J</sup>］<sup>.</sup>矿床 <sub>地质</sub>. 2016, 35<sub>（</sub>4<sub>）</sub>: 829- 845."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                99,
+                736,
+                473,
+                768
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "参考文献："
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                505,
+                122,
+                583,
+                138
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>1</sup>］ 陈杉杉<sup>.</sup>高性能超细<sup>WC</sup>粉质量影响因素探讨［<sup>J</sup>］<sup>.</sup>硬质 <sub>合金，</sub>2019<sub>，</sub>36<sub>（</sub>5<sub>）：</sub>337- 344."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>2</sup>］ 周红翠，于涛，贺鸣<sup>.WC</sup>原料的多晶结构对合金组织及<sub>性能的影响［</sub>J<sub>］</sub>. <sub>硬质合金，</sub>2018<sub>，</sub>35<sub>（</sub>4<sub>）：</sub>249- 257."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>3</sup>］ 罗海辉，谢晨辉，彭宇<sup>.WC</sup>粉粒度特征与硬质合金<sup>WC</sup> 晶粒粒度关系的定量研究［<sup>J</sup>］<sup>.</sup>硬质合金，<sup>2016</sup>，<sup>33</sup>（<sup>5</sup>）：<sup>311-</sup> 321<sub>．</sub>"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>4</sup>］ 张立，王元杰，余贤旺，王振波<sup>.WC</sup>粉末粒度与形貌对硬质合金中<sup>WC</sup>晶粒度 晶粒形貌与合金性能的影响<sub>［</sub>J<sub>］</sub>. <sub>中国钨业，</sub>2008<sub>，</sub>23<sub>（</sub>4<sub>）：</sub>23- 26."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>5</sup>］ 毛善文，尹超，原始<sup>WC</sup>粉末粒度分布及球磨时间对超 细硬质合金微观结构的影响［<sup>J</sup>］<sup>.</sup>硬质合金，<sup>2019</sup>，<sup>36</sup>（<sup>2</sup>）： 126- 133"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>6</sup>］ 雷纯鹏，吴爱华<sup>.</sup>纳米钨粉形貌结构对<sup>WC</sup>粉末性能的影<sub>响［</sub>J<sub>］</sub>.<sub>稀有金属，</sub>2014<sub>（</sub>1<sub>）：</sub>48- 54."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>7</sup>］ 姚兴旺，郝立伟<sup>.APT</sup>原料粒度分布对<sup>WC</sup>粉和超细晶硬 质合金性能影响［<sup>J</sup>］<sup>.</sup>江西化工，<sup>2018</sup>，（<sup>6</sup>）：<sup>122-</sup> <sup>126.</sup>"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>8</sup>］ 郝立伟，李志超，涂洁<sup>.</sup>后续处理解决<sup>APT</sup>粗大颗粒影响 合金晶粒夹粗［<sup>J</sup>］<sup>.</sup>中国钨业，<sup>2016</sup>，（<sup>5</sup>）：<sup>50-53.</sup>"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>9</sup>］ 张莹莹 周武平 王铁军等<sup>.</sup>细颗粒钨粉团聚和消除方法的研究［<sup>J</sup>］<sup>.</sup>粉末冶金工业，<sup>2018</sup>，（<sup>5</sup>）：<sup>11-16.</sup>"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>10</sup>］ 王芦燕，李曹兵，张宇晴<sup>.</sup>射流分级技术在钨制品中的应用［J］.热喷涂技术，2019，（3）：70- 78."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>11</sup>］ 陈杰，林晨光<sup>.</sup>超细<sup>WC</sup>粉末中团聚体的强度［<sup>J</sup>］粉末冶 <sub>金工业，</sub>2008<sub>（</sub>5<sub>）：</sub>25- 29."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>12</sup>］ 张湘<sup>.</sup>碳化温度对超细<sup>WC</sup>粉末性能与合金性能的影响<sub>［</sub>J<sub>］</sub>.<sub>硬质合金，</sub>2019<sub>，</sub>36<sub>（</sub>5<sub>）：</sub>361- 367."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>13</sup>］ 张璐<sup>,</sup>陆必志<sup>,</sup>徐涛<sup>.</sup>超细<sup>WC</sup>制备关键技术及评价方法研<sub>究的新进展［</sub>J<sub>］</sub>.<sub>硬质合金，</sub>2019<sub>，</sub>36<sub>（</sub>6<sub>）：</sub>460- 471."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>6</sup>］ 喻军敏<sup>,</sup>肖秋香<sup>,</sup>万良钦<sup>,</sup>等<sup>.</sup>新疆哈密卡拉塔格地区铜多 <sub>金属成矿规律探讨［</sub>J<sub>］</sub>.<sub>西北地质</sub>,2018,51<sub>（</sub>1<sub>）</sub>:247- 254."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>7</sup>］ 李延军<sup>,</sup>喻军敏<sup>.</sup>新疆哈密市沙尔湖铜金矿地质特征及<sub>找矿远景分析［</sub>J<sub>］</sub>.<sub>世界有色金属</sub>,2019,4<sub>（</sub>20<sub>）</sub>:86- 88."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>8</sup>］ 林忠良<sup>,</sup>曾庆友<sup>.</sup>赣东北桃源铜矿床地质特征及成因探 <sub>讨［</sub>J<sub>］</sub>.<sub>四川有色金属</sub>,2020,4<sub>（</sub>1<sub>）</sub>:38- 42."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>9</sup>］ 谢芳军<sup>,</sup>曾庆友<sup>,</sup>李军<sup>.</sup>金山金矿田雷高雾金矿床地质特 征及找矿标志［J］.四川有色金属,2020,4（4）:6- 10."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "［<sup>10</sup>］ 刘光海<sup>,</sup>孙德梅<sup>,</sup>白大明<sup>.</sup>小热泉子铜矿床物化探找矿效 <sub>果及综合找矿模式［</sub>J<sub>］</sub>.<sub>矿床地质</sub>,2000,4<sub>（</sub>1<sub>）</sub>:68- 75."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                142,
+                884,
+                175
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 4 期"
+                    }
+                ]
+            },
+            "bbox": [
+                94,
+                90,
+                147,
+                104
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "粉体分散方法对细WC生产过程中粒度变化的影响"
+                    }
+                ]
+            },
+            "bbox": [
+                321,
+                90,
+                657,
+                104
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3 5"
+                    }
+                ]
+            },
+            "bbox": [
+                845,
+                91,
+                867,
+                104
+            ]
+        }
+    ]
+]

@@ -1,0 +1,414 @@
+[2026-06-15 17:30:19] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 17:30:19]   Input:  output/txt
+[2026-06-15 17:30:19]   Output: output/stage1
+[2026-06-15 17:30:19]   Stage 1 done.
+[2026-06-15 17:30:19] Stage 2: Space normalization
+[2026-06-15 17:30:19]   Input:  output/stage1
+[2026-06-15 17:30:19]   Output: output/stage2
+[2026-06-15 17:30:19]   Stage 2 done.
+[2026-06-15 17:30:19] Stage 3: References removal (last '参考文献')
+[2026-06-15 17:30:19]   Input:  output/stage2
+[2026-06-15 17:30:19]   Output: output/stage3
+[2026-06-15 17:30:19]   Stage 3 done.
+[2026-06-15 17:30:34] Merge: combining .txt files from output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 17:30:34]   Merged 1 files.
+[2026-06-15 17:30:34] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 17:30:34]   Kept 8/13 lines.
+[2026-06-15 17:30:34] Filter first-char (图/表/#/A-Za-z): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 17:30:34]   Kept 1/8 lines.
+[2026-06-15 17:30:34] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 17:30:34]   Kept 1/1 lines.
+[2026-06-15 17:30:34] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 17:30:34]   Done.
+[2026-06-15 17:30:34] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 17:30:34]   Kept 1/1 lines.
+[2026-06-15 17:30:47] Cleaning single file: output/txt/test_sample.txt → output/test_single_clean.txt
+[2026-06-15 17:30:47]   Done.
+[2026-06-15 17:41:00] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 17:41:00] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 17:41:00] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 17:41:00] ============================================================
+[2026-06-15 17:41:00] STEP: PDF → Markdown conversion
+[2026-06-15 17:41:00] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:41:00] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 17:41:00] Mode:          cli
+[2026-06-15 17:41:00] ============================================================
+[2026-06-15 17:41:00] Found 1 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:41:00] [1/1] acjs202104002.pdf
+[2026-06-15 17:41:00] Converting: acjs202104002.pdf  (mode=lite)
+[2026-06-15 17:41:01]   ✗ FAILED (exit 2)
+[2026-06-15 17:41:01]     stderr: Usage: magic-pdf [OPTIONS]
+[2026-06-15 17:41:01]     stderr: Try 'magic-pdf --help' for help.
+[2026-06-15 17:41:01]     stderr: 
+[2026-06-15 17:41:01]     stderr: Error: No such option '--pdf'. Did you mean '--end'?
+[2026-06-15 17:41:01] Conversion complete: 0 ok, 1 failed, 0 skipped
+[2026-06-15 17:41:01] PDF → Markdown step finished.
+[2026-06-15 17:49:24] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 17:49:24] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 17:49:24] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 17:49:24] ============================================================
+[2026-06-15 17:49:24] STEP: PDF → Markdown conversion
+[2026-06-15 17:49:24] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:49:24] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 17:49:24] Mode:          cli
+[2026-06-15 17:49:24] ============================================================
+[2026-06-15 17:49:24] Found 1 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:49:24] [1/1] acjs202104002.pdf
+[2026-06-15 17:49:24] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 17:49:57]   ✗ FAILED (exit 1)
+[2026-06-15 17:49:57]     stderr: INFO:     Waiting for application shutdown.
+[2026-06-15 17:49:57]     stderr: INFO:     Application shutdown complete.
+[2026-06-15 17:49:57]     stderr: INFO:     Finished server process [56795]
+[2026-06-15 17:49:57]     stderr: Error: 1 task(s) failed while processing documents:
+[2026-06-15 17:49:57]     stderr: - task#1 (acjs202104002): Task 70531824-6df6-439e-899d-a4b01eef3acf failed for task#1 [acjs202104002]: {"task_id": "70531824-6df6-439e-899d-a4b01eef3acf", "status": "failed", "backend": "pipeline", "file_names": ["acjs202104002"], "created_at": "2026-06-15T09:49:27.885625+00:00", "started_at": "2026-06-15T09:49:27.886137+00:00", "completed_at": "2026-06-15T09:49:55.906925+00:00", "error": "No module named 'shapely'", "status_url": "http://127.0.0.1:62568/tasks/70531824-6df6-439e-899d-a4b01eef3acf", "result_url": "http://127.0.0.1:62568/tasks/70531824-6df6-439e-899d-a4b01eef3acf/result", "queued_ahead": 0}
+[2026-06-15 17:49:57] Conversion complete: 0 ok, 1 failed, 0 skipped
+[2026-06-15 17:49:57] PDF → Markdown step finished.
+[2026-06-15 17:49:57] ERROR: txt directory not found: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 17:57:39] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 17:57:39] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 17:57:39] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 17:57:39] ============================================================
+[2026-06-15 17:57:39] STEP: PDF → Markdown conversion
+[2026-06-15 17:57:39] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:57:39] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 17:57:39] Mode:          cli
+[2026-06-15 17:57:39] ============================================================
+[2026-06-15 17:57:39] Found 1 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:57:39] [1/1] acjs202104002.pdf
+[2026-06-15 17:57:39] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 17:58:17]   ✗ FAILED (exit 1)
+[2026-06-15 17:58:17]     stderr: INFO:     Application shutdown complete.
+[2026-06-15 17:58:17]     stderr: INFO:     Finished server process [58399]
+[2026-06-15 17:58:17]     stderr: Error: 1 task(s) failed while processing documents:
+[2026-06-15 17:58:17]     stderr: - task#1 (acjs202104002): Task 1bf4142b-f9ff-4cd8-9756-323fa7cdc564 failed for task#1 [acjs202104002]: {"task_id": "1bf4142b-f9ff-4cd8-9756-323fa7cdc564", "status": "failed", "backend": "pipeline", "file_names": ["acjs202104002"], "created_at": "2026-06-15T09:57:43.820850+00:00", "started_at": "2026-06-15T09:57:43.821432+00:00", "completed_at": "2026-06-15T09:58:15.425435+00:00", "error": "No module named 'ftfy'", "status_url": "http://127.0.0.1:63018/tasks/1bf4142b-f9ff-4cd8-9756-323fa7cdc564", "result_url": "http://127.0.0.1:63018/tasks/1bf4142b-f9ff-4cd8-9756-323fa7cdc564/result", "queued_ahead": 0}
+[2026-06-15 17:58:17]     stderr: ERROR conda.cli.main_run:execute(127): `conda run mineru -p /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input/acjs202104002.pdf -o /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf/acjs202104002 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 17:58:17] Conversion complete: 0 ok, 1 failed, 0 skipped
+[2026-06-15 17:58:17] PDF → Markdown step finished.
+[2026-06-15 17:58:17] ERROR: txt directory not found: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 17:58:46] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 17:58:46] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 17:58:46] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 17:58:46] ============================================================
+[2026-06-15 17:58:46] STEP: PDF → Markdown conversion
+[2026-06-15 17:58:46] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:58:46] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 17:58:46] Mode:          cli
+[2026-06-15 17:58:46] ============================================================
+[2026-06-15 17:58:46] Found 1 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 17:58:46] [1/1] acjs202104002.pdf
+[2026-06-15 17:58:46] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 17:59:27]   ✗ FAILED (exit 1)
+[2026-06-15 17:59:27]     stderr: INFO:     Application shutdown complete.
+[2026-06-15 17:59:27]     stderr: INFO:     Finished server process [58484]
+[2026-06-15 17:59:27]     stderr: Error: 1 task(s) failed while processing documents:
+[2026-06-15 17:59:27]     stderr: - task#1 (acjs202104002): Task b1555b91-aec8-49e1-a82b-3cdb2b1a2d6d failed for task#1 [acjs202104002]: {"task_id": "b1555b91-aec8-49e1-a82b-3cdb2b1a2d6d", "status": "failed", "backend": "pipeline", "file_names": ["acjs202104002"], "created_at": "2026-06-15T09:58:49.874330+00:00", "started_at": "2026-06-15T09:58:49.874855+00:00", "completed_at": "2026-06-15T09:59:24.886230+00:00", "error": "No module named 'pyclipper'", "status_url": "http://127.0.0.1:63199/tasks/b1555b91-aec8-49e1-a82b-3cdb2b1a2d6d", "result_url": "http://127.0.0.1:63199/tasks/b1555b91-aec8-49e1-a82b-3cdb2b1a2d6d/result", "queued_ahead": 0}
+[2026-06-15 17:59:27]     stderr: ERROR conda.cli.main_run:execute(127): `conda run mineru -p /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input/acjs202104002.pdf -o /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf/acjs202104002 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 17:59:27] Conversion complete: 0 ok, 1 failed, 0 skipped
+[2026-06-15 17:59:27] PDF → Markdown step finished.
+[2026-06-15 17:59:27] ERROR: txt directory not found: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:04:38] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:04:38] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:04:38] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:04:38] ============================================================
+[2026-06-15 18:04:38] STEP: PDF → Markdown conversion
+[2026-06-15 18:04:38] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:04:38] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:04:38] Mode:          cli
+[2026-06-15 18:04:38] ============================================================
+[2026-06-15 18:04:38] Found 1 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:04:38] [1/1] acjs202104002.pdf
+[2026-06-15 18:04:38] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 18:05:58]   ✓ OK
+[2026-06-15 18:05:58] Conversion complete: 1 ok, 0 failed, 0 skipped
+[2026-06-15 18:05:58] Moved 1 .md → .txt files to /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:05:58] Removed 0 empty output folder(s)
+[2026-06-15 18:05:58] PDF → Markdown step finished.
+[2026-06-15 18:05:58] ============================================================
+[2026-06-15 18:05:58] STEP: Text cleaning
+[2026-06-15 18:05:58] Source: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:05:58] ============================================================
+[2026-06-15 18:05:58] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 18:05:58]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:05:58]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:05:58]   Stage 1 done.
+[2026-06-15 18:05:58] Stage 2: Space normalization
+[2026-06-15 18:05:58]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:05:58]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:05:58]   Stage 2 done.
+[2026-06-15 18:05:58] Stage 3: References removal (last '参考文献')
+[2026-06-15 18:05:58]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:05:58]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3
+[2026-06-15 18:05:58]   Stage 3 done.
+[2026-06-15 18:05:58] Merge: combining .txt files from /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 18:05:58]   Merged 1 files.
+[2026-06-15 18:05:58] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 18:05:58]   Kept 67/88 lines.
+[2026-06-15 18:05:58] Filter first-char (图/表/#/A-Za-z): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 18:05:58]   Kept 54/67 lines.
+[2026-06-15 18:05:58] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 18:05:58]   Kept 16/54 lines.
+[2026-06-15 18:05:58] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 18:05:58]   Done.
+[2026-06-15 18:05:58] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:05:58]   Kept 22/25 lines.
+[2026-06-15 18:05:58] ============================================================
+[2026-06-15 18:05:58] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:05:58] ============================================================
+[2026-06-15 18:19:39] ERROR: txt directory not found: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:19:58] ERROR: txt directory not found: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:20:35] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:20:35] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:20:35] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:20:35] ============================================================
+[2026-06-15 18:20:35] STEP: PDF → Markdown conversion
+[2026-06-15 18:20:35] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:20:35] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:20:35] Mode:          cli
+[2026-06-15 18:20:35] ============================================================
+[2026-06-15 18:20:35] Found 2 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:20:35] [1/2] acjs202104002.pdf
+[2026-06-15 18:20:35] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 18:21:20]   ✓ OK
+[2026-06-15 18:21:20] [2/2] acjs202202010.pdf
+[2026-06-15 18:21:20] Converting: acjs202202010.pdf  (backend=pipeline)
+[2026-06-15 18:22:03]   ✓ OK
+[2026-06-15 18:22:03] Conversion complete: 2 ok, 0 failed, 0 skipped
+[2026-06-15 18:22:03] Moved 2 .md → .txt files to /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:22:03] Removed 0 empty output folder(s)
+[2026-06-15 18:22:03] PDF → Markdown step finished.
+[2026-06-15 18:22:03] ============================================================
+[2026-06-15 18:22:03] STEP: Text cleaning
+[2026-06-15 18:22:03] Source: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:22:03] ============================================================
+[2026-06-15 18:22:03] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 18:22:03]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:22:03]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:22:03]   Stage 1 done.
+[2026-06-15 18:22:03] Stage 2: Space normalization
+[2026-06-15 18:22:03]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:22:03]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:22:03]   Stage 2 done.
+[2026-06-15 18:22:03] Stage 3: References removal (last '参考文献')
+[2026-06-15 18:22:03]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:22:03]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3
+[2026-06-15 18:22:03]   Stage 3 done.
+[2026-06-15 18:22:03] Merge: combining .txt files from /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 18:22:03]   Merged 2 files.
+[2026-06-15 18:22:03] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 18:22:03]   Kept 111/151 lines.
+[2026-06-15 18:22:03] Filter first-char (图/表/#/A-Za-z): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 18:22:03]   Kept 88/111 lines.
+[2026-06-15 18:22:03] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 18:22:03]   Kept 78/88 lines.
+[2026-06-15 18:22:03] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 18:22:03]   Done.
+[2026-06-15 18:22:03] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:22:03]   Kept 108/110 lines.
+[2026-06-15 18:22:03] ============================================================
+[2026-06-15 18:22:03] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:22:03] ============================================================
+[2026-06-15 18:28:53] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:28:53] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:28:53] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:28:53] ============================================================
+[2026-06-15 18:28:53] STEP: PDF → Markdown conversion
+[2026-06-15 18:28:53] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:28:53] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:28:53] Mode:          cli
+[2026-06-15 18:28:53] ============================================================
+[2026-06-15 18:28:53] Found 2 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:28:53] [1/2] acjs202104002.pdf
+[2026-06-15 18:28:53] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 18:29:39]   ✓ OK
+[2026-06-15 18:29:39] [2/2] acjs202202010.pdf
+[2026-06-15 18:29:39] Converting: acjs202202010.pdf  (backend=pipeline)
+[2026-06-15 18:30:14]   ✓ OK
+[2026-06-15 18:30:14] Conversion complete: 2 ok, 0 failed, 0 skipped
+[2026-06-15 18:30:14] Moved 2 .md → .txt files to /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:30:14] Removed 0 empty output folder(s)
+[2026-06-15 18:30:14] PDF → Markdown step finished.
+[2026-06-15 18:30:14] ============================================================
+[2026-06-15 18:30:14] STEP: Text cleaning
+[2026-06-15 18:30:14] Source: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:30:14] ============================================================
+[2026-06-15 18:30:14] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 18:30:14]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:30:14]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:30:14]   Stage 1 done.
+[2026-06-15 18:30:14] Stage 2: Space normalization
+[2026-06-15 18:30:14]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:30:14]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:30:14]   Stage 2 done.
+[2026-06-15 18:30:14] Stage 3: References removal (last '参考文献')
+[2026-06-15 18:30:14]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:30:14]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3
+[2026-06-15 18:30:14]   Stage 3 done.
+[2026-06-15 18:30:14] Merge: combining .txt files from /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 18:30:14]   Merged 2 files.
+[2026-06-15 18:30:14] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 18:30:14]   Kept 111/151 lines.
+[2026-06-15 18:30:14] Filter first-char (图/表/#/A-Za-z): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 18:30:14]   Kept 88/111 lines.
+[2026-06-15 18:30:14] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 18:30:14]   Kept 78/88 lines.
+[2026-06-15 18:30:14] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 18:30:14]   Done.
+[2026-06-15 18:30:14] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:30:14]   Kept 108/110 lines.
+[2026-06-15 18:30:14] ============================================================
+[2026-06-15 18:30:14] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:30:14] ============================================================
+[2026-06-15 18:32:30] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:32:30] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:32:30] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:32:30] ============================================================
+[2026-06-15 18:32:30] STEP: PDF → Markdown conversion
+[2026-06-15 18:32:30] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:32:30] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:32:30] Mode:          cli
+[2026-06-15 18:32:30] ============================================================
+[2026-06-15 18:32:30] Found 2 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:32:30] [1/2] acjs202104002.pdf
+[2026-06-15 18:32:30] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 18:33:10]   ✓ OK
+[2026-06-15 18:33:10] [2/2] acjs202202010.pdf
+[2026-06-15 18:33:10] Converting: acjs202202010.pdf  (backend=pipeline)
+[2026-06-15 18:33:43]   ✓ OK
+[2026-06-15 18:33:43] Conversion complete: 2 ok, 0 failed, 0 skipped
+[2026-06-15 18:33:43] Moved 2 .md → .txt files to /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:33:43] Removed 0 empty output folder(s)
+[2026-06-15 18:33:43] PDF → Markdown step finished.
+[2026-06-15 18:33:43] ============================================================
+[2026-06-15 18:33:43] STEP: Text cleaning
+[2026-06-15 18:33:43] Source: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:33:43] ============================================================
+[2026-06-15 18:33:43] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 18:33:43]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:33:43]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:33:43]   Stage 1 done.
+[2026-06-15 18:33:43] Stage 2: Space normalization
+[2026-06-15 18:33:43]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:33:43]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:33:43]   Stage 2 done.
+[2026-06-15 18:33:43] Stage 3: References removal (last '参考文献')
+[2026-06-15 18:33:43]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:33:43]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3
+[2026-06-15 18:33:43]   Stage 3 done.
+[2026-06-15 18:33:43] Merge: combining .txt files from /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 18:33:43]   Merged 2 files.
+[2026-06-15 18:33:43] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 18:33:43]   Kept 111/151 lines.
+[2026-06-15 18:33:43] Filter first-char + references: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 18:33:43]   Kept 83/111 lines.
+[2026-06-15 18:33:43] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 18:33:43]   Kept 73/83 lines.
+[2026-06-15 18:33:43] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 18:33:43]   Done.
+[2026-06-15 18:33:43] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:33:43]   Kept 103/105 lines.
+[2026-06-15 18:33:43] ============================================================
+[2026-06-15 18:33:43] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:33:43] ============================================================
+[2026-06-15 18:33:43] Cleaned up intermediate files. Only final.txt remains.
+[2026-06-15 18:37:03] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:37:03] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:37:03] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:37:03] ============================================================
+[2026-06-15 18:37:03] STEP: PDF → Markdown conversion
+[2026-06-15 18:37:03] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:37:03] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:37:03] Mode:          cli
+[2026-06-15 18:37:03] ============================================================
+[2026-06-15 18:37:03] Found 2 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:37:03] [1/2] acjs202104002.pdf
+[2026-06-15 18:37:03] Converting: acjs202104002.pdf  (backend=pipeline)
+[2026-06-15 18:37:44]   ✓ OK
+[2026-06-15 18:37:44] [2/2] acjs202202010.pdf
+[2026-06-15 18:37:44] Converting: acjs202202010.pdf  (backend=pipeline)
+[2026-06-15 18:38:18]   ✓ OK
+[2026-06-15 18:38:18] Conversion complete: 2 ok, 0 failed, 0 skipped
+[2026-06-15 18:38:18] Moved 2 .md → .txt files to /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:38:18] Removed 0 empty output folder(s)
+[2026-06-15 18:38:18] PDF → Markdown step finished.
+[2026-06-15 18:38:18] ============================================================
+[2026-06-15 18:38:18] STEP: Text cleaning
+[2026-06-15 18:38:18] Source: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:38:18] ============================================================
+[2026-06-15 18:38:18] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 18:38:18]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:38:18]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:38:18]   Stage 1 done.
+[2026-06-15 18:38:18] Stage 2: Space normalization
+[2026-06-15 18:38:18]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:38:18]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:38:18]   Stage 2 done.
+[2026-06-15 18:38:18] Stage 3: References removal (last '参考文献')
+[2026-06-15 18:38:18]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:38:18]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3
+[2026-06-15 18:38:18]   Stage 3 done.
+[2026-06-15 18:38:18] Merge: combining .txt files from /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 18:38:18]   Merged 2 files.
+[2026-06-15 18:38:18] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 18:38:18]   Kept 111/151 lines.
+[2026-06-15 18:38:18] Filter first-char + references: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 18:38:18]   Kept 83/111 lines.
+[2026-06-15 18:38:18] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 18:38:18]   Kept 73/83 lines.
+[2026-06-15 18:38:18] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 18:38:18]   Done.
+[2026-06-15 18:38:18] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:38:18]   Kept 103/105 lines.
+[2026-06-15 18:38:18] ============================================================
+[2026-06-15 18:38:18] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:38:18] ============================================================
+[2026-06-15 18:38:18] Cleaned up intermediate files. Kept magic-pdf/ for resume tracking.
+[2026-06-15 18:38:41] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:38:41] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:38:41] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:38:41] ============================================================
+[2026-06-15 18:38:41] STEP: PDF → Markdown conversion
+[2026-06-15 18:38:41] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:38:41] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:38:41] Mode:          cli
+[2026-06-15 18:38:41] ============================================================
+[2026-06-15 18:38:41] Found 2 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:38:41] [1/2] acjs202104002.pdf
+[2026-06-15 18:38:41]   → Skipped (already converted)
+[2026-06-15 18:38:41] [2/2] acjs202202010.pdf
+[2026-06-15 18:38:41]   → Skipped (already converted)
+[2026-06-15 18:38:41] Conversion complete: 0 ok, 0 failed, 2 skipped
+[2026-06-15 18:38:41] Moved 2 .md → .txt files to /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:38:41] Removed 0 empty output folder(s)
+[2026-06-15 18:38:41] PDF → Markdown step finished.
+[2026-06-15 18:38:41] ============================================================
+[2026-06-15 18:38:41] STEP: Text cleaning
+[2026-06-15 18:38:41] Source: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:38:41] ============================================================
+[2026-06-15 18:38:41] Stage 1: LaTeX removal + fullwidth→halfwidth + image removal
+[2026-06-15 18:38:41]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/txt
+[2026-06-15 18:38:41]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:38:41]   Stage 1 done.
+[2026-06-15 18:38:41] Stage 2: Space normalization
+[2026-06-15 18:38:41]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage1
+[2026-06-15 18:38:41]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:38:41]   Stage 2 done.
+[2026-06-15 18:38:41] Stage 3: References removal (last '参考文献')
+[2026-06-15 18:38:41]   Input:  /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage2
+[2026-06-15 18:38:41]   Output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3
+[2026-06-15 18:38:41]   Stage 3 done.
+[2026-06-15 18:38:41] Merge: combining .txt files from /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/stage3 → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt
+[2026-06-15 18:38:41]   Merged 2 files.
+[2026-06-15 18:38:41] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt
+[2026-06-15 18:38:41]   Kept 111/151 lines.
+[2026-06-15 18:38:41] Filter first-char + references: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_1.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt
+[2026-06-15 18:38:41]   Kept 83/111 lines.
+[2026-06-15 18:38:41] Filter English ratio (> 20%): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_2.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt
+[2026-06-15 18:38:41]   Kept 73/83 lines.
+[2026-06-15 18:38:41] Split long lines (>200) at 。: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_3.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt
+[2026-06-15 18:38:41]   Done.
+[2026-06-15 18:38:41] Filter short lines (<20 chars): /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/all_4.txt → /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:38:41]   Kept 103/105 lines.
+[2026-06-15 18:38:41] ============================================================
+[2026-06-15 18:38:41] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
+[2026-06-15 18:38:41] ============================================================
+[2026-06-15 18:38:41] Cleaned up intermediate files. Kept magic-pdf/ for resume tracking.
