@@ -1,0 +1,4 @@
+output/magic-pdf/
+pdf_input/
+pipeline.log
+.DS_Store

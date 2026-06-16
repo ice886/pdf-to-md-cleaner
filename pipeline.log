@@ -412,3 +412,1170 @@
 [2026-06-15 18:38:41] Text cleaning complete. Final output: /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/final.txt
 [2026-06-15 18:38:41] ============================================================
 [2026-06-15 18:38:41] Cleaned up intermediate files. Kept magic-pdf/ for resume tracking.
+[2026-06-15 18:42:05] ╔══════════════════════════════════════════════════════════╗
+[2026-06-15 18:42:05] ║       PDF → Markdown → Text Cleaning Pipeline           ║
+[2026-06-15 18:42:05] ╚══════════════════════════════════════════════════════════╝
+[2026-06-15 18:42:05] ============================================================
+[2026-06-15 18:42:05] STEP: PDF → Markdown conversion
+[2026-06-15 18:42:05] PDF input:     /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:42:05] Output:        /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf
+[2026-06-15 18:42:05] Mode:          cli
+[2026-06-15 18:42:05] ============================================================
+[2026-06-15 18:42:05] Found 976 PDF file(s) in /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input
+[2026-06-15 18:42:05] [1/976] ADKG202301004.pdf
+[2026-06-15 18:42:05] Converting: ADKG202301004.pdf  (backend=pipeline)
+[2026-06-15 18:42:42]   ✓ OK
+[2026-06-15 18:42:42] [2/976] ADKG202302006.pdf
+[2026-06-15 18:42:42] Converting: ADKG202302006.pdf  (backend=pipeline)
+[2026-06-15 18:43:23]   ✓ OK
+[2026-06-15 18:43:23] [3/976] CDLG202404005.pdf
+[2026-06-15 18:43:23] Converting: CDLG202404005.pdf  (backend=pipeline)
+[2026-06-15 18:44:20]   ✓ OK
+[2026-06-15 18:44:20] [4/976] CJXB202404016.pdf
+[2026-06-15 18:44:20] Converting: CJXB202404016.pdf  (backend=pipeline)
+[2026-06-15 18:45:02]   ✓ OK
+[2026-06-15 18:45:02] [5/976] COLO202412026.pdf
+[2026-06-15 18:45:02] Converting: COLO202412026.pdf  (backend=pipeline)
+[2026-06-15 18:45:33]   ✓ OK
+[2026-06-15 18:45:33] [6/976] COLO202412029.pdf
+[2026-06-15 18:45:33] Converting: COLO202412029.pdf  (backend=pipeline)
+[2026-06-15 18:46:06]   ✓ OK
+[2026-06-15 18:46:06] [7/976] COLO202412033.pdf
+[2026-06-15 18:46:06] Converting: COLO202412033.pdf  (backend=pipeline)
+[2026-06-15 18:46:35]   ✓ OK
+[2026-06-15 18:46:35] [8/976] CZXB202402008.pdf
+[2026-06-15 18:46:35] Converting: CZXB202402008.pdf  (backend=pipeline)
+[2026-06-15 18:47:08]   ✓ OK
+[2026-06-15 18:47:08] [9/976] CZXB202402019.pdf
+[2026-06-15 18:47:08] Converting: CZXB202402019.pdf  (backend=pipeline)
+[2026-06-15 18:47:37]   ✓ OK
+[2026-06-15 18:47:37] [10/976] DIZI202404019.pdf
+[2026-06-15 18:47:37] Converting: DIZI202404019.pdf  (backend=pipeline)
+[2026-06-15 18:49:04]   ✓ OK
+[2026-06-15 18:49:04] [11/976] DIZI202404022.pdf
+[2026-06-15 18:49:04] Converting: DIZI202404022.pdf  (backend=pipeline)
+[2026-06-15 18:49:33]   ✓ OK
+[2026-06-15 18:49:33] [12/976] DIZI202404023.pdf
+[2026-06-15 18:49:33] Converting: DIZI202404023.pdf  (backend=pipeline)
+[2026-06-15 18:49:57]   ✓ OK
+[2026-06-15 18:49:57] [13/976] DZKT202404012.pdf
+[2026-06-15 18:49:57] Converting: DZKT202404012.pdf  (backend=pipeline)
+[2026-06-15 18:50:33]   ✓ OK
+[2026-06-15 18:50:33] [14/976] FJKS202405018.pdf
+[2026-06-15 18:50:33] Converting: FJKS202405018.pdf  (backend=pipeline)
+[2026-06-15 18:51:24]   ✓ OK
+[2026-06-15 18:51:24] [15/976] HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈.pdf
+[2026-06-15 18:51:24] Converting: HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈.pdf  (backend=pipeline)
+[2026-06-15 19:10:55]   ✗ FAILED (exit 1)
+[2026-06-15 19:10:55]     stderr: /opt/homebrew/Caskroom/miniforge/base/envs/pdfmd/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+[2026-06-15 19:10:55]     stderr:   warnings.warn('resource_tracker: There appear to be %d '
+[2026-06-15 19:10:55]     stderr: Error: 1 task(s) failed while processing documents:
+[2026-06-15 19:10:55]     stderr: - task#1 (HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈): Failed to query task status for task#1 [HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈]: 502 Bad Gateway
+[2026-06-15 19:10:55]     stderr: ERROR conda.cli.main_run:execute(127): `conda run mineru -p /Users/ice/Desktop/GM_code/pdf_md_pipeline/pdf_input/HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈.pdf -o /Users/ice/Desktop/GM_code/pdf_md_pipeline/output/magic-pdf/HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 19:10:55] [16/976] ICP-AES法在测定金矿化学成分中的应用研究_宋尚.pdf
+[2026-06-15 19:10:55] Converting: ICP-AES法在测定金矿化学成分中的应用研究_宋尚.pdf  (backend=pipeline)
+[2026-06-15 19:27:45]   ✓ OK
+[2026-06-15 19:27:45] [17/976] LIBS技术结合机器学习的金矿围岩蚀变分析方法研究_白晓晗.pdf
+[2026-06-15 19:27:45] Converting: LIBS技术结合机器学习的金矿围岩蚀变分析方法研究_白晓晗.pdf  (backend=pipeline)
+[2026-06-15 20:49:10] Found 976 PDFs. Already done: 0
+[2026-06-15 20:49:10] [1/976] ADKG202301004
+[2026-06-15 20:49:10]   Converting: ADKG202301004.pdf
+[2026-06-15 20:50:05]   Appended 75 lines to final.txt
+[2026-06-15 20:50:05] [2/976] ADKG202302006
+[2026-06-15 20:50:05]   Converting: ADKG202302006.pdf
+[2026-06-15 20:50:42]   Appended 103 lines to final.txt
+[2026-06-15 20:50:42] [3/976] CDLG202404005
+[2026-06-15 20:50:42]   Converting: CDLG202404005.pdf
+[2026-06-15 20:51:34]   Appended 69 lines to final.txt
+[2026-06-15 20:51:34] [4/976] CJXB202404016
+[2026-06-15 20:51:34]   Converting: CJXB202404016.pdf
+[2026-06-15 20:52:13]   Appended 82 lines to final.txt
+[2026-06-15 20:52:13] [5/976] COLO202412026
+[2026-06-15 20:52:13]   Converting: COLO202412026.pdf
+[2026-06-15 20:52:40]   Appended 52 lines to final.txt
+[2026-06-15 20:52:40] [6/976] COLO202412029
+[2026-06-15 20:52:40]   Converting: COLO202412029.pdf
+[2026-06-15 20:53:10]   Appended 71 lines to final.txt
+[2026-06-15 20:53:10] [7/976] COLO202412033
+[2026-06-15 20:53:10]   Converting: COLO202412033.pdf
+[2026-06-15 20:53:37]   Appended 34 lines to final.txt
+[2026-06-15 20:53:37] [8/976] CZXB202402008
+[2026-06-15 20:53:37]   Converting: CZXB202402008.pdf
+[2026-06-15 20:54:09]   Appended 107 lines to final.txt
+[2026-06-15 20:54:09] [9/976] CZXB202402019
+[2026-06-15 20:54:09]   Converting: CZXB202402019.pdf
+[2026-06-15 20:54:37]   Appended 48 lines to final.txt
+[2026-06-15 20:54:37] [10/976] DIZI202404019
+[2026-06-15 20:54:37]   Converting: DIZI202404019.pdf
+[2026-06-15 20:55:56]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/DIZI202404019.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/DIZI202404019 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 20:55:56]   Skipping (conversion failed)
+[2026-06-15 20:55:56] [11/976] DIZI202404022
+[2026-06-15 20:55:56]   Converting: DIZI202404022.pdf
+[2026-06-15 20:56:24]   Appended 21 lines to final.txt
+[2026-06-15 20:56:24] [12/976] DIZI202404023
+[2026-06-15 20:56:24]   Converting: DIZI202404023.pdf
+[2026-06-15 20:56:46]   Appended 16 lines to final.txt
+[2026-06-15 20:56:46] [13/976] DZKT202404012
+[2026-06-15 20:56:46]   Converting: DZKT202404012.pdf
+[2026-06-15 20:57:20]   Appended 63 lines to final.txt
+[2026-06-15 20:57:20] [14/976] FJKS202405018
+[2026-06-15 20:57:20]   Converting: FJKS202405018.pdf
+[2026-06-15 20:58:07]   Appended 61 lines to final.txt
+[2026-06-15 20:58:07] [15/976] HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈
+[2026-06-15 20:58:07]   Converting: HClO_4与FeCl_3...浸出贵州难浸金矿的实验研究_黄成戈.pdf
+[2026-06-15 21:02:51]   Appended 360 lines to final.txt
+[2026-06-15 21:02:51] [16/976] ICP-AES法在测定金矿化学成分中的应用研究_宋尚
+[2026-06-15 21:02:51]   Converting: ICP-AES法在测定金矿化学成分中的应用研究_宋尚.pdf
+[2026-06-15 21:03:18]   Appended 54 lines to final.txt
+[2026-06-15 21:03:18] [17/976] LIBS技术结合机器学习的金矿围岩蚀变分析方法研究_白晓晗
+[2026-06-15 21:03:18]   Converting: LIBS技术结合机器学习的金矿围岩蚀变分析方法研究_白晓晗.pdf
+[2026-06-15 21:08:30]   Appended 341 lines to final.txt
+[2026-06-15 21:08:30] [18/976] ML553金矿开发项目投资收益分析
+[2026-06-15 21:08:30]   Converting: ML553金矿开发项目投资收益分析.pdf
+[2026-06-15 21:09:50]   Appended 288 lines to final.txt
+[2026-06-15 21:09:50] [19/976] PSAs对金矿含氰废水中铜氰络合离子处理研究_宋烁烁
+[2026-06-15 21:09:50]   Converting: PSAs对金矿含氰废水中铜氰络合离子处理研究_宋烁烁.pdf
+[2026-06-15 21:11:42]   Appended 350 lines to final.txt
+[2026-06-15 21:11:42] [20/976] RS技术在金矿普查勘探中的应用
+[2026-06-15 21:11:42]   Converting: RS技术在金矿普查勘探中的应用.pdf
+[2026-06-15 21:12:08]   Appended 125 lines to final.txt
+[2026-06-15 21:12:08] [21/976] acjs202104002
+[2026-06-15 21:12:08]   Appended 51 lines to final.txt
+[2026-06-15 21:12:08] [22/976] acjs202202010
+[2026-06-15 21:12:08]   Appended 50 lines to final.txt
+[2026-06-15 21:12:08] [23/976] acjs202301005
+[2026-06-15 21:12:08]   Converting: acjs202301005.pdf
+[2026-06-15 21:12:43]   Appended 34 lines to final.txt
+[2026-06-15 21:12:43] [24/976] acjs202301006
+[2026-06-15 21:12:43]   Converting: acjs202301006.pdf
+[2026-06-15 21:13:11]   Appended 32 lines to final.txt
+[2026-06-15 21:13:11] [25/976] acjs202302010
+[2026-06-15 21:13:11]   Converting: acjs202302010.pdf
+[2026-06-15 21:13:46]   Appended 48 lines to final.txt
+[2026-06-15 21:13:46] [26/976] acjs202303005
+[2026-06-15 21:13:46]   Converting: acjs202303005.pdf
+[2026-06-15 21:14:16]   Appended 34 lines to final.txt
+[2026-06-15 21:14:16] [27/976] acjs202303007
+[2026-06-15 21:14:16]   Converting: acjs202303007.pdf
+[2026-06-15 21:14:44]   Appended 57 lines to final.txt
+[2026-06-15 21:14:44] [28/976] acjs202401004
+[2026-06-15 21:14:44]   Converting: acjs202401004.pdf
+[2026-06-15 21:15:17]   Appended 62 lines to final.txt
+[2026-06-15 21:15:17] [29/976] acjs202402011
+[2026-06-15 21:15:17]   Converting: acjs202402011.pdf
+[2026-06-15 21:15:46]   Appended 56 lines to final.txt
+[2026-06-15 21:15:46] [30/976] acjs202402017
+[2026-06-15 21:15:46]   Converting: acjs202402017.pdf
+[2026-06-15 21:16:14]   Appended 46 lines to final.txt
+[2026-06-15 21:16:14] [31/976] acjs202501006
+[2026-06-15 21:16:14]   Converting: acjs202501006.pdf
+[2026-06-15 21:16:43]   Appended 65 lines to final.txt
+[2026-06-15 21:16:43] [32/976] acjs202501009
+[2026-06-15 21:16:43]   Converting: acjs202501009.pdf
+[2026-06-15 21:17:17]   Appended 50 lines to final.txt
+[2026-06-15 21:17:17] [33/976] acjs202501010
+[2026-06-15 21:17:17]   Converting: acjs202501010.pdf
+[2026-06-15 21:17:49]   Appended 55 lines to final.txt
+[2026-06-15 21:17:49] [34/976] ahdz202202002
+[2026-06-15 21:17:49]   Converting: ahdz202202002.pdf
+[2026-06-15 21:18:26]   Appended 74 lines to final.txt
+[2026-06-15 21:18:26] [35/976] ahdz202202003
+[2026-06-15 21:18:26]   Converting: ahdz202202003.pdf
+[2026-06-15 21:19:10]   Appended 42 lines to final.txt
+[2026-06-15 21:19:10] [36/976] ahdz202203006
+[2026-06-15 21:19:10]   Converting: ahdz202203006.pdf
+[2026-06-15 21:19:43]   Appended 50 lines to final.txt
+[2026-06-15 21:19:43] [37/976] ahdz202204002
+[2026-06-15 21:19:43]   Converting: ahdz202204002.pdf
+[2026-06-15 21:20:14]   Appended 78 lines to final.txt
+[2026-06-15 21:20:14] [38/976] ahdz202302005
+[2026-06-15 21:20:14]   Converting: ahdz202302005.pdf
+[2026-06-15 21:20:43]   Appended 48 lines to final.txt
+[2026-06-15 21:20:43] [39/976] ahdz202302007
+[2026-06-15 21:20:43]   Converting: ahdz202302007.pdf
+[2026-06-15 21:21:21]   Appended 68 lines to final.txt
+[2026-06-15 21:21:21] [40/976] ahdz202302009
+[2026-06-15 21:21:21]   Converting: ahdz202302009.pdf
+[2026-06-15 21:21:49]   Appended 50 lines to final.txt
+[2026-06-15 21:21:49] [41/976] ahdz202401001
+[2026-06-15 21:21:49]   Converting: ahdz202401001.pdf
+[2026-06-15 21:22:16]   Appended 58 lines to final.txt
+[2026-06-15 21:22:16] [42/976] ahdz202401021
+[2026-06-15 21:22:16]   Converting: ahdz202401021.pdf
+[2026-06-15 21:22:57]   Appended 40 lines to final.txt
+[2026-06-15 21:22:57] [43/976] ahdz202402002
+[2026-06-15 21:22:57]   Converting: ahdz202402002.pdf
+[2026-06-15 21:23:30]   Appended 50 lines to final.txt
+[2026-06-15 21:23:30] [44/976] ahdz202404002
+[2026-06-15 21:23:30]   Converting: ahdz202404002.pdf
+[2026-06-15 21:24:01]   Appended 42 lines to final.txt
+[2026-06-15 21:24:01] [45/976] ahdz202404005
+[2026-06-15 21:24:01]   Converting: ahdz202404005.pdf
+[2026-06-15 21:24:39]   Appended 57 lines to final.txt
+[2026-06-15 21:24:39] [46/976] ahdz202501002
+[2026-06-15 21:24:39]   Converting: ahdz202501002.pdf
+[2026-06-15 21:25:07]   Appended 39 lines to final.txt
+[2026-06-15 21:25:07] [47/976] ahdz202501003
+[2026-06-15 21:25:07]   Converting: ahdz202501003.pdf
+[2026-06-15 21:25:37]   Appended 64 lines to final.txt
+[2026-06-15 21:25:37] [48/976] assf202405003
+[2026-06-15 21:25:37]   Converting: assf202405003.pdf
+[2026-06-15 21:26:04]   Appended 132 lines to final.txt
+[2026-06-15 21:26:04] [49/976] assz202201024
+[2026-06-15 21:26:04]   Converting: assz202201024.pdf
+[2026-06-15 21:26:41]   Appended 31 lines to final.txt
+[2026-06-15 21:26:41] [50/976] base202304033
+[2026-06-15 21:26:41]   Converting: base202304033.pdf
+[2026-06-15 21:27:25]   Appended 91 lines to final.txt
+[2026-06-15 21:27:25] [51/976] bcdt202205007
+[2026-06-15 21:27:25]   Converting: bcdt202205007.pdf
+[2026-06-15 21:28:04]   Appended 106 lines to final.txt
+[2026-06-15 21:28:04] [52/976] bcdt202205008
+[2026-06-15 21:28:04]   Converting: bcdt202205008.pdf
+[2026-06-15 21:28:41]   Appended 93 lines to final.txt
+[2026-06-15 21:28:41] [53/976] bfhj202203038
+[2026-06-15 21:28:41]   Converting: bfhj202203038.pdf
+[2026-06-15 21:29:19]   Appended 38 lines to final.txt
+[2026-06-15 21:29:19] [54/976] bfhj202205037
+[2026-06-15 21:29:19]   Converting: bfhj202205037.pdf
+[2026-06-15 21:29:57]   Appended 37 lines to final.txt
+[2026-06-15 21:29:57] [55/976] bfxb202204006
+[2026-06-15 21:29:57]   Converting: bfxb202204006.pdf
+[2026-06-15 21:30:45]   Appended 49 lines to final.txt
+[2026-06-15 21:30:45] [56/976] bfyy202219012
+[2026-06-15 21:30:45]   Converting: bfyy202219012.pdf
+[2026-06-15 21:31:27]   Appended 63 lines to final.txt
+[2026-06-15 21:31:27] [57/976] bjjn202210009
+[2026-06-15 21:31:27]   Converting: bjjn202210009.pdf
+[2026-06-15 21:31:53]   Appended 52 lines to final.txt
+[2026-06-15 21:31:53] [58/976] bjkd202210004
+[2026-06-15 21:31:53]   Converting: bjkd202210004.pdf
+[2026-06-15 21:32:23]   Appended 39 lines to final.txt
+[2026-06-15 21:32:23] [59/976] bopo202302004
+[2026-06-15 21:32:23]   Converting: bopo202302004.pdf
+[2026-06-15 21:32:58]   Appended 59 lines to final.txt
+[2026-06-15 21:32:58] [60/976] btzy202301006
+[2026-06-15 21:32:58]   Converting: btzy202301006.pdf
+[2026-06-15 21:33:26]   Appended 47 lines to final.txt
+[2026-06-15 21:33:26] [61/976] bztd202310006
+[2026-06-15 21:33:26]   Converting: bztd202310006.pdf
+[2026-06-15 21:33:51]   Appended 15 lines to final.txt
+[2026-06-15 21:33:51] [62/976] bztd202406006
+[2026-06-15 21:33:51]   Converting: bztd202406006.pdf
+[2026-06-15 21:34:15]   Appended 17 lines to final.txt
+[2026-06-15 21:34:15] [63/976] ccdz202203002
+[2026-06-15 21:34:15]   Converting: ccdz202203002.pdf
+[2026-06-15 21:34:57]   Appended 67 lines to final.txt
+[2026-06-15 21:34:57] [64/976] ccdz202203018
+[2026-06-15 21:34:57]   Converting: ccdz202203018.pdf
+[2026-06-15 21:36:07]   Appended 105 lines to final.txt
+[2026-06-15 21:36:07] [65/976] ccdz202206009
+[2026-06-15 21:36:07]   Converting: ccdz202206009.pdf
+[2026-06-15 21:36:44]   Appended 60 lines to final.txt
+[2026-06-15 21:36:44] [66/976] ccdz202301008
+[2026-06-15 21:36:44]   Converting: ccdz202301008.pdf
+[2026-06-15 21:53:47]   Appended 87 lines to final.txt
+[2026-06-15 21:53:47] [67/976] ccdz202301010
+[2026-06-15 21:53:47]   Converting: ccdz202301010.pdf
+[2026-06-15 22:13:45]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/ccdz202301010.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/ccdz202301010 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 22:13:45]   Skipping (conversion failed)
+[2026-06-15 22:13:45] [68/976] ccdz202303003
+[2026-06-15 22:13:45]   Converting: ccdz202303003.pdf
+[2026-06-15 22:14:32]   Appended 68 lines to final.txt
+[2026-06-15 22:14:32] [69/976] ccdz202303004
+[2026-06-15 22:14:32]   Converting: ccdz202303004.pdf
+[2026-06-15 22:15:59]   Appended 89 lines to final.txt
+[2026-06-15 22:15:59] [70/976] ccdz202303005
+[2026-06-15 22:15:59]   Converting: ccdz202303005.pdf
+[2026-06-15 22:18:00]   Appended 85 lines to final.txt
+[2026-06-15 22:18:00] [71/976] ccdz202303006
+[2026-06-15 22:18:00]   Converting: ccdz202303006.pdf
+[2026-06-15 22:35:39]   Appended 55 lines to final.txt
+[2026-06-15 22:35:39] [72/976] ccdz202303007
+[2026-06-15 22:35:39]   Converting: ccdz202303007.pdf
+[2026-06-15 22:36:55]   Appended 75 lines to final.txt
+[2026-06-15 22:36:55] [73/976] ccdz202303008
+[2026-06-15 22:36:55]   Converting: ccdz202303008.pdf
+[2026-06-15 22:38:15]   Appended 51 lines to final.txt
+[2026-06-15 22:38:15] [74/976] ccdz202303010
+[2026-06-15 22:38:15]   Converting: ccdz202303010.pdf
+[2026-06-15 22:55:31]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/ccdz202303010.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/ccdz202303010 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 22:55:31]   Skipping (conversion failed)
+[2026-06-15 22:55:31] [75/976] ccdz202305009
+[2026-06-15 22:55:31]   Converting: ccdz202305009.pdf
+[2026-06-15 22:57:37]   Appended 166 lines to final.txt
+[2026-06-15 22:57:37] [76/976] ccdz202402010
+[2026-06-15 22:57:37]   Converting: ccdz202402010.pdf
+[2026-06-15 22:59:10]   Appended 40 lines to final.txt
+[2026-06-15 22:59:10] [77/976] ccdz202405011
+[2026-06-15 22:59:10]   Converting: ccdz202405011.pdf
+[2026-06-15 23:16:08]   Appended 39 lines to final.txt
+[2026-06-15 23:16:08] [78/976] ccdz202406002
+[2026-06-15 23:16:08]   Converting: ccdz202406002.pdf
+[2026-06-15 23:16:48]   Appended 37 lines to final.txt
+[2026-06-15 23:16:48] [79/976] ccdz202501009
+[2026-06-15 23:16:48]   Converting: ccdz202501009.pdf
+[2026-06-15 23:17:41]   Appended 105 lines to final.txt
+[2026-06-15 23:17:41] [80/976] ccdz202501010
+[2026-06-15 23:17:41]   Converting: ccdz202501010.pdf
+[2026-06-15 23:18:56]   Appended 64 lines to final.txt
+[2026-06-15 23:18:56] [81/976] ccdz202502007
+[2026-06-15 23:18:56]   Converting: ccdz202502007.pdf
+[2026-06-15 23:33:37]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/ccdz202502007.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/ccdz202502007 -b pipeline -m auto` failed. (See above for error)
+[2026-06-15 23:33:37]   Skipping (conversion failed)
+[2026-06-15 23:33:37] [82/976] ccdz202502010
+[2026-06-15 23:33:37]   Converting: ccdz202502010.pdf
+[2026-06-16 00:21:51]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/ccdz202502010.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/ccdz202502010 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 00:21:51]   Skipping (conversion failed)
+[2026-06-16 00:21:51] [83/976] ccdz202503007
+[2026-06-16 00:21:51]   Converting: ccdz202503007.pdf
+[2026-06-16 00:22:52]   Appended 47 lines to final.txt
+[2026-06-16 00:22:52] [84/976] ccdz202503023
+[2026-06-16 00:22:52]   Converting: ccdz202503023.pdf
+[2026-06-16 00:24:59]   Appended 37 lines to final.txt
+[2026-06-16 00:24:59] [85/976] ccrn202403009
+[2026-06-16 00:24:59]   Converting: ccrn202403009.pdf
+[2026-06-16 00:25:27]   Appended 85 lines to final.txt
+[2026-06-16 00:25:27] [86/976] cdlg202201004
+[2026-06-16 00:25:27]   Converting: cdlg202201004.pdf
+[2026-06-16 00:26:22]   Appended 104 lines to final.txt
+[2026-06-16 00:26:22] [87/976] cdlg202206006
+[2026-06-16 00:26:22]   Converting: cdlg202206006.pdf
+[2026-06-16 00:27:34]   Appended 57 lines to final.txt
+[2026-06-16 00:27:34] [88/976] cdlg202502007
+[2026-06-16 00:27:34]   Converting: cdlg202502007.pdf
+[2026-06-16 00:45:21]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/cdlg202502007.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/cdlg202502007 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 00:45:21]   Skipping (conversion failed)
+[2026-06-16 00:45:21] [89/976] cfxb202203002
+[2026-06-16 00:45:21]   Converting: cfxb202203002.pdf
+[2026-06-16 00:45:57]   Appended 30 lines to final.txt
+[2026-06-16 00:45:57] [90/976] cgcz202202012
+[2026-06-16 00:45:57]   Converting: cgcz202202012.pdf
+[2026-06-16 00:46:35]   Appended 25 lines to final.txt
+[2026-06-16 00:46:35] [91/976] cjkb202210002
+[2026-06-16 00:46:35]   Converting: cjkb202210002.pdf
+[2026-06-16 00:48:39]   Appended 94 lines to final.txt
+[2026-06-16 00:48:39] [92/976] cjxb202205015
+[2026-06-16 00:48:39]   Converting: cjxb202205015.pdf
+[2026-06-16 00:49:45]   Appended 156 lines to final.txt
+[2026-06-16 00:49:45] [93/976] clkx202106013
+[2026-06-16 00:49:45]   Converting: clkx202106013.pdf
+[2026-06-16 01:05:44]   Appended 78 lines to final.txt
+[2026-06-16 01:05:44] [94/976] colo202118021
+[2026-06-16 01:05:44]   Converting: colo202118021.pdf
+[2026-06-16 01:06:08]   Appended 39 lines to final.txt
+[2026-06-16 01:06:08] [95/976] colo202118027
+[2026-06-16 01:06:08]   Converting: colo202118027.pdf
+[2026-06-16 01:06:33]   Appended 24 lines to final.txt
+[2026-06-16 01:06:33] [96/976] colo202118028
+[2026-06-16 01:06:33]   Converting: colo202118028.pdf
+[2026-06-16 01:07:01]   Appended 38 lines to final.txt
+[2026-06-16 01:07:01] [97/976] colo202118032
+[2026-06-16 01:07:01]   Converting: colo202118032.pdf
+[2026-06-16 01:07:29]   Appended 19 lines to final.txt
+[2026-06-16 01:07:29] [98/976] colo202118034
+[2026-06-16 01:07:29]   Converting: colo202118034.pdf
+[2026-06-16 01:07:54]   Appended 24 lines to final.txt
+[2026-06-16 01:07:54] [99/976] colo202118036
+[2026-06-16 01:07:54]   Converting: colo202118036.pdf
+[2026-06-16 01:08:18]   Appended 17 lines to final.txt
+[2026-06-16 01:08:18] [100/976] colo202118039
+[2026-06-16 01:08:18]   Converting: colo202118039.pdf
+[2026-06-16 01:24:12]   Appended 61 lines to final.txt
+[2026-06-16 01:24:12] [101/976] colo202118041
+[2026-06-16 01:24:12]   Converting: colo202118041.pdf
+[2026-06-16 01:24:38]   Appended 37 lines to final.txt
+[2026-06-16 01:24:38] [102/976] colo202118043
+[2026-06-16 01:24:38]   Converting: colo202118043.pdf
+[2026-06-16 01:41:32]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202118043.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202118043 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 01:41:32]   Skipping (conversion failed)
+[2026-06-16 01:41:32] [103/976] colo202118044
+[2026-06-16 01:41:32]   Converting: colo202118044.pdf
+[2026-06-16 01:57:26]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202118044.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202118044 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 01:57:26]   Skipping (conversion failed)
+[2026-06-16 01:57:26] [104/976] colo202118050
+[2026-06-16 01:57:26]   Converting: colo202118050.pdf
+[2026-06-16 01:57:52]   Appended 38 lines to final.txt
+[2026-06-16 01:57:52] [105/976] colo202118060
+[2026-06-16 01:57:52]   Converting: colo202118060.pdf
+[2026-06-16 02:13:26]   Appended 24 lines to final.txt
+[2026-06-16 02:13:26] [106/976] colo202118087
+[2026-06-16 02:13:26]   Converting: colo202118087.pdf
+[2026-06-16 02:30:11]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202118087.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202118087 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 02:30:11]   Skipping (conversion failed)
+[2026-06-16 02:30:11] [107/976] colo202119030
+[2026-06-16 02:30:11]   Converting: colo202119030.pdf
+[2026-06-16 02:30:35]   Appended 39 lines to final.txt
+[2026-06-16 02:30:35] [108/976] colo202119042
+[2026-06-16 02:30:35]   Converting: colo202119042.pdf
+[2026-06-16 02:48:12]   Appended 23 lines to final.txt
+[2026-06-16 02:48:12] [109/976] colo202119047
+[2026-06-16 02:48:12]   Converting: colo202119047.pdf
+[2026-06-16 02:48:39]   Appended 43 lines to final.txt
+[2026-06-16 02:48:39] [110/976] colo202119050
+[2026-06-16 02:48:39]   Converting: colo202119050.pdf
+[2026-06-16 03:04:05]   Appended 28 lines to final.txt
+[2026-06-16 03:04:05] [111/976] colo202120026
+[2026-06-16 03:04:05]   Converting: colo202120026.pdf
+[2026-06-16 03:04:31]   Appended 49 lines to final.txt
+[2026-06-16 03:04:31] [112/976] colo202120037
+[2026-06-16 03:04:31]   Converting: colo202120037.pdf
+[2026-06-16 03:21:55]   Appended 54 lines to final.txt
+[2026-06-16 03:21:55] [113/976] colo202120069
+[2026-06-16 03:21:55]   Converting: colo202120069.pdf
+[2026-06-16 03:56:03]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202120069.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202120069 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 03:56:03]   Skipping (conversion failed)
+[2026-06-16 03:56:03] [114/976] colo202120086
+[2026-06-16 03:56:03]   Converting: colo202120086.pdf
+[2026-06-16 03:56:33]   Appended 29 lines to final.txt
+[2026-06-16 03:56:33] [115/976] colo202121039
+[2026-06-16 03:56:33]   Converting: colo202121039.pdf
+[2026-06-16 04:09:34]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202121039.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202121039 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 04:09:34]   Skipping (conversion failed)
+[2026-06-16 04:09:34] [116/976] colo202121042
+[2026-06-16 04:09:34]   Converting: colo202121042.pdf
+[2026-06-16 04:25:19]   Appended 35 lines to final.txt
+[2026-06-16 04:25:19] [117/976] colo202121078
+[2026-06-16 04:25:19]   Converting: colo202121078.pdf
+[2026-06-16 04:25:44]   Appended 52 lines to final.txt
+[2026-06-16 04:25:44] [118/976] colo202121099
+[2026-06-16 04:25:44]   Converting: colo202121099.pdf
+[2026-06-16 04:42:38]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202121099.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202121099 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 04:42:38]   Skipping (conversion failed)
+[2026-06-16 04:42:38] [119/976] colo202122021
+[2026-06-16 04:42:38]   Converting: colo202122021.pdf
+[2026-06-16 04:43:14]   Appended 31 lines to final.txt
+[2026-06-16 04:43:14] [120/976] colo202122036
+[2026-06-16 04:43:14]   Converting: colo202122036.pdf
+[2026-06-16 04:59:00]   Appended 47 lines to final.txt
+[2026-06-16 04:59:00] [121/976] colo202122040
+[2026-06-16 04:59:00]   Converting: colo202122040.pdf
+[2026-06-16 04:59:27]   Appended 37 lines to final.txt
+[2026-06-16 04:59:27] [122/976] colo202122057
+[2026-06-16 04:59:27]   Converting: colo202122057.pdf
+[2026-06-16 05:15:41]   Appended 28 lines to final.txt
+[2026-06-16 05:15:41] [123/976] colo202123013
+[2026-06-16 05:15:41]   Converting: colo202123013.pdf
+[2026-06-16 05:16:11]   Appended 71 lines to final.txt
+[2026-06-16 05:16:11] [124/976] colo202123014
+[2026-06-16 05:16:11]   Converting: colo202123014.pdf
+[2026-06-16 05:16:46]   Appended 51 lines to final.txt
+[2026-06-16 05:16:46] [125/976] colo202123016
+[2026-06-16 05:16:46]   Converting: colo202123016.pdf
+[2026-06-16 05:17:15]   Appended 45 lines to final.txt
+[2026-06-16 05:17:15] [126/976] colo202123019
+[2026-06-16 05:17:15]   Converting: colo202123019.pdf
+[2026-06-16 05:17:43]   Appended 52 lines to final.txt
+[2026-06-16 05:17:43] [127/976] colo202123023
+[2026-06-16 05:17:43]   Converting: colo202123023.pdf
+[2026-06-16 05:18:13]   Appended 56 lines to final.txt
+[2026-06-16 05:18:13] [128/976] colo202123025
+[2026-06-16 05:18:13]   Converting: colo202123025.pdf
+[2026-06-16 05:18:48]   Appended 33 lines to final.txt
+[2026-06-16 05:18:48] [129/976] colo202124017
+[2026-06-16 05:18:48]   Converting: colo202124017.pdf
+[2026-06-16 05:19:23]   Appended 46 lines to final.txt
+[2026-06-16 05:19:23] [130/976] colo202124018
+[2026-06-16 05:19:23]   Converting: colo202124018.pdf
+[2026-06-16 05:19:56]   Appended 82 lines to final.txt
+[2026-06-16 05:19:56] [131/976] colo202124019
+[2026-06-16 05:19:56]   Converting: colo202124019.pdf
+[2026-06-16 05:20:24]   Appended 40 lines to final.txt
+[2026-06-16 05:20:24] [132/976] colo202124020
+[2026-06-16 05:20:24]   Converting: colo202124020.pdf
+[2026-06-16 05:20:51]   Appended 70 lines to final.txt
+[2026-06-16 05:20:51] [133/976] colo202124032
+[2026-06-16 05:20:51]   Converting: colo202124032.pdf
+[2026-06-16 05:21:19]   Appended 97 lines to final.txt
+[2026-06-16 05:21:19] [134/976] colo202124033
+[2026-06-16 05:21:19]   Converting: colo202124033.pdf
+[2026-06-16 05:21:57]   Appended 46 lines to final.txt
+[2026-06-16 05:21:57] [135/976] colo202124052
+[2026-06-16 05:21:57]   Converting: colo202124052.pdf
+[2026-06-16 05:22:23]   Appended 45 lines to final.txt
+[2026-06-16 05:22:23] [136/976] colo202201016
+[2026-06-16 05:22:23]   Converting: colo202201016.pdf
+[2026-06-16 05:22:51]   Appended 43 lines to final.txt
+[2026-06-16 05:22:51] [137/976] colo202201034
+[2026-06-16 05:22:51]   Converting: colo202201034.pdf
+[2026-06-16 05:23:27]   Appended 52 lines to final.txt
+[2026-06-16 05:23:27] [138/976] colo202201052
+[2026-06-16 05:23:27]   Converting: colo202201052.pdf
+[2026-06-16 05:24:12]   Appended 65 lines to final.txt
+[2026-06-16 05:24:12] [139/976] colo202202021
+[2026-06-16 05:24:12]   Converting: colo202202021.pdf
+[2026-06-16 05:25:41]   Appended 48 lines to final.txt
+[2026-06-16 05:25:41] [140/976] colo202203023
+[2026-06-16 05:25:41]   Converting: colo202203023.pdf
+[2026-06-16 05:41:57]   Appended 63 lines to final.txt
+[2026-06-16 05:41:57] [141/976] colo202204020
+[2026-06-16 05:41:57]   Converting: colo202204020.pdf
+[2026-06-16 05:42:28]   Appended 63 lines to final.txt
+[2026-06-16 05:42:28] [142/976] colo202204028
+[2026-06-16 05:42:28]   Converting: colo202204028.pdf
+[2026-06-16 05:42:53]   Appended 62 lines to final.txt
+[2026-06-16 05:42:53] [143/976] colo202205016
+[2026-06-16 05:42:53]   Converting: colo202205016.pdf
+[2026-06-16 05:43:19]   Appended 56 lines to final.txt
+[2026-06-16 05:43:19] [144/976] colo202205019
+[2026-06-16 05:43:19]   Converting: colo202205019.pdf
+[2026-06-16 05:43:50]   Appended 46 lines to final.txt
+[2026-06-16 05:43:50] [145/976] colo202205025
+[2026-06-16 05:43:50]   Converting: colo202205025.pdf
+[2026-06-16 05:44:21]   Appended 83 lines to final.txt
+[2026-06-16 05:44:21] [146/976] colo202205027
+[2026-06-16 05:44:21]   Converting: colo202205027.pdf
+[2026-06-16 05:44:47]   Appended 35 lines to final.txt
+[2026-06-16 05:44:47] [147/976] colo202205028
+[2026-06-16 05:44:47]   Converting: colo202205028.pdf
+[2026-06-16 05:45:14]   Appended 44 lines to final.txt
+[2026-06-16 05:45:14] [148/976] colo202205041
+[2026-06-16 05:45:14]   Converting: colo202205041.pdf
+[2026-06-16 05:45:39]   Appended 45 lines to final.txt
+[2026-06-16 05:45:39] [149/976] colo202205047
+[2026-06-16 05:45:39]   Converting: colo202205047.pdf
+[2026-06-16 05:46:06]   Appended 53 lines to final.txt
+[2026-06-16 05:46:06] [150/976] colo202205070
+[2026-06-16 05:46:06]   Converting: colo202205070.pdf
+[2026-06-16 05:46:41]   Appended 29 lines to final.txt
+[2026-06-16 05:46:41] [151/976] colo202206027
+[2026-06-16 05:46:41]   Converting: colo202206027.pdf
+[2026-06-16 05:47:13]   Appended 48 lines to final.txt
+[2026-06-16 05:47:13] [152/976] colo202206031
+[2026-06-16 05:47:13]   Converting: colo202206031.pdf
+[2026-06-16 05:48:32]   Appended 69 lines to final.txt
+[2026-06-16 05:48:32] [153/976] colo202206035
+[2026-06-16 05:48:32]   Converting: colo202206035.pdf
+[2026-06-16 06:06:04]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202206035.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202206035 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 06:06:04]   Skipping (conversion failed)
+[2026-06-16 06:06:04] [154/976] colo202206038
+[2026-06-16 06:06:04]   Converting: colo202206038.pdf
+[2026-06-16 06:06:32]   Appended 57 lines to final.txt
+[2026-06-16 06:06:32] [155/976] colo202206041
+[2026-06-16 06:06:32]   Converting: colo202206041.pdf
+[2026-06-16 06:07:01]   Appended 67 lines to final.txt
+[2026-06-16 06:07:01] [156/976] colo202206065
+[2026-06-16 06:07:01]   Converting: colo202206065.pdf
+[2026-06-16 06:07:32]   Appended 40 lines to final.txt
+[2026-06-16 06:07:32] [157/976] colo202207022
+[2026-06-16 06:07:32]   Converting: colo202207022.pdf
+[2026-06-16 06:08:05]   Appended 56 lines to final.txt
+[2026-06-16 06:08:05] [158/976] colo202207025
+[2026-06-16 06:08:05]   Converting: colo202207025.pdf
+[2026-06-16 06:08:38]   Appended 68 lines to final.txt
+[2026-06-16 06:08:38] [159/976] colo202207034
+[2026-06-16 06:08:38]   Converting: colo202207034.pdf
+[2026-06-16 06:09:07]   Appended 28 lines to final.txt
+[2026-06-16 06:09:07] [160/976] colo202208011
+[2026-06-16 06:09:07]   Converting: colo202208011.pdf
+[2026-06-16 06:09:34]   Appended 48 lines to final.txt
+[2026-06-16 06:09:34] [161/976] colo202208018
+[2026-06-16 06:09:34]   Converting: colo202208018.pdf
+[2026-06-16 06:26:26]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202208018.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202208018 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 06:26:26]   Skipping (conversion failed)
+[2026-06-16 06:26:26] [162/976] colo202208020
+[2026-06-16 06:26:26]   Converting: colo202208020.pdf
+[2026-06-16 06:26:52]   Appended 63 lines to final.txt
+[2026-06-16 06:26:52] [163/976] colo202208044
+[2026-06-16 06:26:52]   Converting: colo202208044.pdf
+[2026-06-16 06:43:07]   Appended 51 lines to final.txt
+[2026-06-16 06:43:07] [164/976] colo202209016
+[2026-06-16 06:43:07]   Converting: colo202209016.pdf
+[2026-06-16 06:43:37]   Appended 61 lines to final.txt
+[2026-06-16 06:43:37] [165/976] colo202209021
+[2026-06-16 06:43:37]   Converting: colo202209021.pdf
+[2026-06-16 06:59:48]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202209021.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202209021 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 06:59:48]   Skipping (conversion failed)
+[2026-06-16 06:59:48] [166/976] colo202209022
+[2026-06-16 06:59:48]   Converting: colo202209022.pdf
+[2026-06-16 07:15:50]   Appended 77 lines to final.txt
+[2026-06-16 07:15:50] [167/976] colo202209023
+[2026-06-16 07:15:50]   Converting: colo202209023.pdf
+[2026-06-16 07:16:15]   Appended 87 lines to final.txt
+[2026-06-16 07:16:15] [168/976] colo202209027
+[2026-06-16 07:16:15]   Converting: colo202209027.pdf
+[2026-06-16 07:23:04]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202209027.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202209027 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 07:23:04]   Skipping (conversion failed)
+[2026-06-16 07:23:04] [169/976] colo202209031
+[2026-06-16 07:23:04]   Converting: colo202209031.pdf
+[2026-06-16 07:56:47]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202209031.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202209031 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 07:56:47]   Skipping (conversion failed)
+[2026-06-16 07:56:47] [170/976] colo202209038
+[2026-06-16 07:56:47]   Converting: colo202209038.pdf
+[2026-06-16 07:57:15]   Appended 81 lines to final.txt
+[2026-06-16 07:57:15] [171/976] colo202209040
+[2026-06-16 07:57:15]   Converting: colo202209040.pdf
+[2026-06-16 07:58:52]   Appended 41 lines to final.txt
+[2026-06-16 07:58:52] [172/976] colo202209054
+[2026-06-16 07:58:52]   Converting: colo202209054.pdf
+[2026-06-16 08:16:24]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202209054.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202209054 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 08:16:24]   Skipping (conversion failed)
+[2026-06-16 08:16:24] [173/976] colo202210006
+[2026-06-16 08:16:24]   Converting: colo202210006.pdf
+[2026-06-16 08:16:54]   Appended 48 lines to final.txt
+[2026-06-16 08:16:54] [174/976] colo202210008
+[2026-06-16 08:16:54]   Converting: colo202210008.pdf
+[2026-06-16 08:34:42]   Appended 64 lines to final.txt
+[2026-06-16 08:34:42] [175/976] colo202210019
+[2026-06-16 08:34:42]   Converting: colo202210019.pdf
+[2026-06-16 08:52:18]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202210019.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202210019 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 08:52:18]   Skipping (conversion failed)
+[2026-06-16 08:52:18] [176/976] colo202210020
+[2026-06-16 08:52:18]   Converting: colo202210020.pdf
+[2026-06-16 08:52:44]   Appended 45 lines to final.txt
+[2026-06-16 08:52:44] [177/976] colo202210025
+[2026-06-16 08:52:44]   Converting: colo202210025.pdf
+[2026-06-16 08:53:21]   Appended 29 lines to final.txt
+[2026-06-16 08:53:21] [178/976] colo202210026
+[2026-06-16 08:53:21]   Converting: colo202210026.pdf
+[2026-06-16 08:53:50]   Appended 28 lines to final.txt
+[2026-06-16 08:53:50] [179/976] colo202210030
+[2026-06-16 08:53:50]   Converting: colo202210030.pdf
+[2026-06-16 08:54:20]   Appended 70 lines to final.txt
+[2026-06-16 08:54:20] [180/976] colo202210036
+[2026-06-16 08:54:20]   Converting: colo202210036.pdf
+[2026-06-16 08:54:49]   Appended 75 lines to final.txt
+[2026-06-16 08:54:49] [181/976] colo202210040
+[2026-06-16 08:54:49]   Converting: colo202210040.pdf
+[2026-06-16 08:55:16]   Appended 33 lines to final.txt
+[2026-06-16 08:55:16] [182/976] colo202211031
+[2026-06-16 08:55:16]   Converting: colo202211031.pdf
+[2026-06-16 08:55:43]   Appended 54 lines to final.txt
+[2026-06-16 08:55:43] [183/976] colo202211032
+[2026-06-16 08:55:43]   Converting: colo202211032.pdf
+[2026-06-16 08:56:09]   Appended 83 lines to final.txt
+[2026-06-16 08:56:09] [184/976] colo202211038
+[2026-06-16 08:56:09]   Converting: colo202211038.pdf
+[2026-06-16 08:56:35]   Appended 38 lines to final.txt
+[2026-06-16 08:56:35] [185/976] colo202211063
+[2026-06-16 08:56:35]   Converting: colo202211063.pdf
+[2026-06-16 08:57:07]   Appended 46 lines to final.txt
+[2026-06-16 08:57:07] [186/976] colo202212013
+[2026-06-16 08:57:07]   Converting: colo202212013.pdf
+[2026-06-16 08:57:45]   Appended 62 lines to final.txt
+[2026-06-16 08:57:45] [187/976] colo202212014
+[2026-06-16 08:57:45]   Converting: colo202212014.pdf
+[2026-06-16 08:58:20]   Appended 48 lines to final.txt
+[2026-06-16 08:58:20] [188/976] colo202212019
+[2026-06-16 08:58:20]   Converting: colo202212019.pdf
+[2026-06-16 08:58:46]   Appended 41 lines to final.txt
+[2026-06-16 08:58:46] [189/976] colo202212021
+[2026-06-16 08:58:46]   Converting: colo202212021.pdf
+[2026-06-16 09:14:43]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202212021.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202212021 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 09:14:43]   Skipping (conversion failed)
+[2026-06-16 09:14:43] [190/976] colo202212022
+[2026-06-16 09:14:43]   Converting: colo202212022.pdf
+[2026-06-16 09:23:48]   Appended 35 lines to final.txt
+[2026-06-16 09:23:48] [191/976] colo202212024
+[2026-06-16 09:23:48]   Converting: colo202212024.pdf
+[2026-06-16 09:24:14]   Appended 79 lines to final.txt
+[2026-06-16 09:24:14] [192/976] colo202212026
+[2026-06-16 09:24:14]   Converting: colo202212026.pdf
+[2026-06-16 09:28:55]   FAILED (exit 1): nda run mineru -p /Users/ice/Desktop/pdf_md_pipeline/pdf_input/colo202212026.pdf -o /Users/ice/Desktop/pdf_md_pipeline/output/magic-pdf/colo202212026 -b pipeline -m auto` failed. (See above for error)
+[2026-06-16 09:28:55]   Skipping (conversion failed)
+[2026-06-16 09:28:55] [193/976] colo202212031
+[2026-06-16 09:28:55]   Converting: colo202212031.pdf
+[2026-06-16 09:29:23]   Appended 65 lines to final.txt
+[2026-06-16 09:29:23] [194/976] colo202212032
+[2026-06-16 09:29:23]   Converting: colo202212032.pdf
+[2026-06-16 09:29:51]   Appended 20 lines to final.txt
+[2026-06-16 09:29:51] [195/976] colo202212033
+[2026-06-16 09:29:51]   Converting: colo202212033.pdf
+[2026-06-16 09:30:28]   Appended 54 lines to final.txt
+[2026-06-16 09:30:28] [196/976] colo202212035
+[2026-06-16 09:30:28]   Converting: colo202212035.pdf
+[2026-06-16 09:31:02]   Appended 49 lines to final.txt
+[2026-06-16 09:31:02] [197/976] colo202212036
+[2026-06-16 09:31:02]   Converting: colo202212036.pdf
+[2026-06-16 09:31:33]   Appended 35 lines to final.txt
+[2026-06-16 09:31:33] [198/976] colo202213016
+[2026-06-16 09:31:33]   Converting: colo202213016.pdf
+[2026-06-16 09:32:01]   Appended 55 lines to final.txt
+[2026-06-16 09:32:01] [199/976] colo202213018
+[2026-06-16 09:32:01]   Converting: colo202213018.pdf
+[2026-06-16 09:32:30]   Appended 48 lines to final.txt
+[2026-06-16 09:32:30] [200/976] colo202213023
+[2026-06-16 09:32:30]   Converting: colo202213023.pdf
+[2026-06-16 09:33:01]   Appended 48 lines to final.txt
+[2026-06-16 09:33:01] [201/976] colo202213024
+[2026-06-16 09:33:01]   Converting: colo202213024.pdf
+[2026-06-16 09:33:35]   Appended 64 lines to final.txt
+[2026-06-16 09:33:35] [202/976] colo202213033
+[2026-06-16 09:33:35]   Converting: colo202213033.pdf
+[2026-06-16 09:34:10]   Appended 48 lines to final.txt
+[2026-06-16 09:34:10] [203/976] colo202213034
+[2026-06-16 09:34:10]   Converting: colo202213034.pdf
+[2026-06-16 09:34:44]   Appended 71 lines to final.txt
+[2026-06-16 09:34:44] [204/976] colo202213038
+[2026-06-16 09:34:44]   Converting: colo202213038.pdf
+[2026-06-16 09:35:18]   Appended 45 lines to final.txt
+[2026-06-16 09:35:18] [205/976] colo202214017
+[2026-06-16 09:35:18]   Converting: colo202214017.pdf
+[2026-06-16 09:35:47]   Appended 49 lines to final.txt
+[2026-06-16 09:35:47] [206/976] colo202214026
+[2026-06-16 09:35:47]   Converting: colo202214026.pdf
+[2026-06-16 09:36:21]   Appended 45 lines to final.txt
+[2026-06-16 09:36:21] [207/976] colo202214032
+[2026-06-16 09:36:21]   Converting: colo202214032.pdf
+[2026-06-16 09:36:52]   Appended 34 lines to final.txt
+[2026-06-16 09:36:52] [208/976] colo202214033
+[2026-06-16 09:36:52]   Converting: colo202214033.pdf
+[2026-06-16 09:37:29]   Appended 74 lines to final.txt
+[2026-06-16 09:37:29] [209/976] colo202214047
+[2026-06-16 09:37:29]   Converting: colo202214047.pdf
+[2026-06-16 09:37:58]   Appended 73 lines to final.txt
+[2026-06-16 09:37:58] [210/976] colo202214048
+[2026-06-16 09:37:58]   Converting: colo202214048.pdf
+[2026-06-16 09:38:33]   Appended 43 lines to final.txt
+[2026-06-16 09:38:33] [211/976] colo202215023
+[2026-06-16 09:38:33]   Converting: colo202215023.pdf
+[2026-06-16 09:39:08]   Appended 53 lines to final.txt
+[2026-06-16 09:39:08] [212/976] colo202215025
+[2026-06-16 09:39:08]   Converting: colo202215025.pdf
+[2026-06-16 09:39:35]   Appended 45 lines to final.txt
+[2026-06-16 09:39:35] [213/976] colo202215026
+[2026-06-16 09:39:35]   Converting: colo202215026.pdf
+[2026-06-16 09:40:08]   Appended 56 lines to final.txt
+[2026-06-16 09:40:08] [214/976] colo202215034
+[2026-06-16 09:40:08]   Converting: colo202215034.pdf
+[2026-06-16 09:40:41]   Appended 41 lines to final.txt
+[2026-06-16 09:40:41] [215/976] colo202215037
+[2026-06-16 09:40:41]   Converting: colo202215037.pdf
+[2026-06-16 09:41:14]   Appended 44 lines to final.txt
+[2026-06-16 09:41:14] [216/976] colo202215070
+[2026-06-16 09:41:14]   Converting: colo202215070.pdf
+[2026-06-16 09:41:47]   Appended 64 lines to final.txt
+[2026-06-16 09:41:47] [217/976] colo202215078
+[2026-06-16 09:41:47]   Converting: colo202215078.pdf
+[2026-06-16 09:42:20]   Appended 31 lines to final.txt
+[2026-06-16 09:42:20] [218/976] colo202216017
+[2026-06-16 09:42:20]   Converting: colo202216017.pdf
+[2026-06-16 09:42:47]   Appended 100 lines to final.txt
+[2026-06-16 09:42:47] [219/976] colo202217013
+[2026-06-16 09:42:47]   Converting: colo202217013.pdf
+[2026-06-16 09:43:24]   Appended 26 lines to final.txt
+[2026-06-16 09:43:24] [220/976] colo202217018
+[2026-06-16 09:43:24]   Converting: colo202217018.pdf
+[2026-06-16 09:43:58]   Appended 73 lines to final.txt
+[2026-06-16 09:43:58] [221/976] colo202217021
+[2026-06-16 09:43:58]   Converting: colo202217021.pdf
+[2026-06-16 09:44:27]   Appended 69 lines to final.txt
+[2026-06-16 09:44:27] [222/976] colo202217023
+[2026-06-16 09:44:27]   Converting: colo202217023.pdf
+[2026-06-16 09:44:59]   Appended 63 lines to final.txt
+[2026-06-16 09:44:59] [223/976] colo202217024
+[2026-06-16 09:44:59]   Converting: colo202217024.pdf
+[2026-06-16 09:45:28]   Appended 30 lines to final.txt
+[2026-06-16 09:45:28] [224/976] colo202217028
+[2026-06-16 09:45:28]   Converting: colo202217028.pdf
+[2026-06-16 09:45:58]   Appended 35 lines to final.txt
+[2026-06-16 09:45:58] [225/976] colo202217029
+[2026-06-16 09:45:58]   Converting: colo202217029.pdf
+[2026-06-16 09:46:31]   Appended 45 lines to final.txt
+[2026-06-16 09:46:31] [226/976] colo202217036
+[2026-06-16 09:46:31]   Converting: colo202217036.pdf
+[2026-06-16 09:47:11]   Appended 35 lines to final.txt
+[2026-06-16 09:47:11] [227/976] colo202217042
+[2026-06-16 09:47:11]   Converting: colo202217042.pdf
+[2026-06-16 09:47:41]   Appended 45 lines to final.txt
+[2026-06-16 09:47:41] [228/976] colo202217048
+[2026-06-16 09:47:41]   Converting: colo202217048.pdf
+[2026-06-16 09:48:13]   Appended 41 lines to final.txt
+[2026-06-16 09:48:13] [229/976] colo202217072
+[2026-06-16 09:48:13]   Converting: colo202217072.pdf
+[2026-06-16 09:49:16]   Appended 65 lines to final.txt
+[2026-06-16 09:49:16] [230/976] colo202218014
+[2026-06-16 09:49:16]   Converting: colo202218014.pdf
+[2026-06-16 09:49:58]   Appended 25 lines to final.txt
+[2026-06-16 09:49:58] [231/976] colo202218024
+[2026-06-16 09:49:58]   Converting: colo202218024.pdf
+[2026-06-16 09:50:37]   Appended 62 lines to final.txt
+[2026-06-16 09:50:37] [232/976] colo202218034
+[2026-06-16 09:50:37]   Converting: colo202218034.pdf
+[2026-06-16 09:51:31]   Appended 73 lines to final.txt
+[2026-06-16 09:51:31] [233/976] colo202219007
+[2026-06-16 09:51:31]   Converting: colo202219007.pdf
+[2026-06-16 09:52:06]   Appended 36 lines to final.txt
+[2026-06-16 09:52:06] [234/976] colo202219020
+[2026-06-16 09:52:06]   Converting: colo202219020.pdf
+[2026-06-16 09:52:36]   Appended 59 lines to final.txt
+[2026-06-16 09:52:36] [235/976] colo202219022
+[2026-06-16 09:52:36]   Converting: colo202219022.pdf
+[2026-06-16 09:53:04]   Appended 46 lines to final.txt
+[2026-06-16 09:53:04] [236/976] colo202219031
+[2026-06-16 09:53:04]   Converting: colo202219031.pdf
+[2026-06-16 09:53:36]   Appended 63 lines to final.txt
+[2026-06-16 09:53:36] [237/976] colo202220025
+[2026-06-16 09:53:36]   Converting: colo202220025.pdf
+[2026-06-16 09:54:06]   Appended 53 lines to final.txt
+[2026-06-16 09:54:06] [238/976] colo202220027
+[2026-06-16 09:54:06]   Converting: colo202220027.pdf
+[2026-06-16 09:54:33]   Appended 42 lines to final.txt
+[2026-06-16 09:54:33] [239/976] colo202220029
+[2026-06-16 09:54:33]   Converting: colo202220029.pdf
+[2026-06-16 09:55:06]   Appended 33 lines to final.txt
+[2026-06-16 09:55:06] [240/976] colo202220030
+[2026-06-16 09:55:06]   Converting: colo202220030.pdf
+[2026-06-16 09:55:38]   Appended 34 lines to final.txt
+[2026-06-16 09:55:38] [241/976] colo202220035
+[2026-06-16 09:55:38]   Converting: colo202220035.pdf
+[2026-06-16 09:56:11]   Appended 48 lines to final.txt
+[2026-06-16 09:56:11] [242/976] colo202220039
+[2026-06-16 09:56:11]   Converting: colo202220039.pdf
+[2026-06-16 09:56:42]   Appended 25 lines to final.txt
+[2026-06-16 09:56:42] [243/976] colo202220040
+[2026-06-16 09:56:42]   Converting: colo202220040.pdf
+[2026-06-16 09:57:17]   Appended 43 lines to final.txt
+[2026-06-16 09:57:17] [244/976] colo202221017
+[2026-06-16 09:57:17]   Converting: colo202221017.pdf
+[2026-06-16 09:57:47]   Appended 60 lines to final.txt
+[2026-06-16 09:57:47] [245/976] colo202221018
+[2026-06-16 09:57:47]   Converting: colo202221018.pdf
+[2026-06-16 09:58:15]   Appended 46 lines to final.txt
+[2026-06-16 09:58:15] [246/976] colo202221026
+[2026-06-16 09:58:15]   Converting: colo202221026.pdf
+[2026-06-16 09:58:45]   Appended 38 lines to final.txt
+[2026-06-16 09:58:45] [247/976] colo202221029
+[2026-06-16 09:58:45]   Converting: colo202221029.pdf
+[2026-06-16 09:59:14]   Appended 58 lines to final.txt
+[2026-06-16 09:59:14] [248/976] colo202221032
+[2026-06-16 09:59:14]   Converting: colo202221032.pdf
+[2026-06-16 09:59:45]   Appended 49 lines to final.txt
+[2026-06-16 09:59:45] [249/976] colo202221033
+[2026-06-16 09:59:45]   Converting: colo202221033.pdf
+[2026-06-16 10:00:16]   Appended 52 lines to final.txt
+[2026-06-16 10:00:16] [250/976] colo202222019
+[2026-06-16 10:00:16]   Converting: colo202222019.pdf
+[2026-06-16 10:00:46]   Appended 65 lines to final.txt
+[2026-06-16 10:00:46] [251/976] colo202222020
+[2026-06-16 10:00:46]   Converting: colo202222020.pdf
+[2026-06-16 10:01:24]   Appended 48 lines to final.txt
+[2026-06-16 10:01:24] [252/976] colo202222023
+[2026-06-16 10:01:24]   Converting: colo202222023.pdf
+[2026-06-16 10:01:52]   Appended 47 lines to final.txt
+[2026-06-16 10:01:52] [253/976] colo202222026
+[2026-06-16 10:01:52]   Converting: colo202222026.pdf
+[2026-06-16 10:02:24]   Appended 94 lines to final.txt
+[2026-06-16 10:02:24] [254/976] colo202222039
+[2026-06-16 10:02:24]   Converting: colo202222039.pdf
+[2026-06-16 10:02:53]   Appended 83 lines to final.txt
+[2026-06-16 10:02:53] [255/976] colo202222041
+[2026-06-16 10:02:53]   Converting: colo202222041.pdf
+[2026-06-16 10:03:26]   Appended 51 lines to final.txt
+[2026-06-16 10:03:26] [256/976] colo202223019
+[2026-06-16 10:03:26]   Converting: colo202223019.pdf
+[2026-06-16 10:03:57]   Appended 57 lines to final.txt
+[2026-06-16 10:03:57] [257/976] colo202223024
+[2026-06-16 10:03:57]   Converting: colo202223024.pdf
+[2026-06-16 10:04:33]   Appended 46 lines to final.txt
+[2026-06-16 10:04:33] [258/976] colo202223027
+[2026-06-16 10:04:33]   Converting: colo202223027.pdf
+[2026-06-16 10:05:06]   Appended 43 lines to final.txt
+[2026-06-16 10:05:06] [259/976] colo202223029
+[2026-06-16 10:05:06]   Converting: colo202223029.pdf
+[2026-06-16 10:05:35]   Appended 47 lines to final.txt
+[2026-06-16 10:05:35] [260/976] colo202224017
+[2026-06-16 10:05:35]   Converting: colo202224017.pdf
+[2026-06-16 10:06:05]   Appended 52 lines to final.txt
+[2026-06-16 10:06:05] [261/976] colo202224018
+[2026-06-16 10:06:05]   Converting: colo202224018.pdf
+[2026-06-16 10:06:40]   Appended 41 lines to final.txt
+[2026-06-16 10:06:40] [262/976] colo202224021
+[2026-06-16 10:06:40]   Converting: colo202224021.pdf
+[2026-06-16 10:07:17]   Appended 60 lines to final.txt
+[2026-06-16 10:07:17] [263/976] colo202224024
+[2026-06-16 10:07:17]   Converting: colo202224024.pdf
+[2026-06-16 10:07:45]   Appended 23 lines to final.txt
+[2026-06-16 10:07:45] [264/976] colo202301020
+[2026-06-16 10:07:45]   Converting: colo202301020.pdf
+[2026-06-16 10:08:15]   Appended 56 lines to final.txt
+[2026-06-16 10:08:15] [265/976] colo202301024
+[2026-06-16 10:08:15]   Converting: colo202301024.pdf
+[2026-06-16 10:08:53]   Appended 30 lines to final.txt
+[2026-06-16 10:08:53] [266/976] colo202301029
+[2026-06-16 10:08:53]   Converting: colo202301029.pdf
+[2026-06-16 10:09:30]   Appended 48 lines to final.txt
+[2026-06-16 10:09:30] [267/976] colo202301030
+[2026-06-16 10:09:30]   Converting: colo202301030.pdf
+[2026-06-16 10:09:59]   Appended 64 lines to final.txt
+[2026-06-16 10:09:59] [268/976] colo202301031
+[2026-06-16 10:09:59]   Converting: colo202301031.pdf
+[2026-06-16 10:10:28]   Appended 62 lines to final.txt
+[2026-06-16 10:10:28] [269/976] colo202301044
+[2026-06-16 10:10:28]   Converting: colo202301044.pdf
+[2026-06-16 10:10:57]   Appended 93 lines to final.txt
+[2026-06-16 10:10:57] [270/976] colo202302021
+[2026-06-16 10:10:57]   Converting: colo202302021.pdf
+[2026-06-16 10:11:32]   Appended 44 lines to final.txt
+[2026-06-16 10:11:32] [271/976] colo202302022
+[2026-06-16 10:11:32]   Converting: colo202302022.pdf
+[2026-06-16 10:12:18]   Appended 58 lines to final.txt
+[2026-06-16 10:12:18] [272/976] colo202302030
+[2026-06-16 10:12:18]   Converting: colo202302030.pdf
+[2026-06-16 10:12:46]   Appended 53 lines to final.txt
+[2026-06-16 10:12:46] [273/976] colo202302071
+[2026-06-16 10:12:46]   Converting: colo202302071.pdf
+[2026-06-16 10:13:24]   Appended 54 lines to final.txt
+[2026-06-16 10:13:24] [274/976] colo202303018
+[2026-06-16 10:13:24]   Converting: colo202303018.pdf
+[2026-06-16 10:13:53]   Appended 40 lines to final.txt
+[2026-06-16 10:13:53] [275/976] colo202303024
+[2026-06-16 10:13:53]   Converting: colo202303024.pdf
+[2026-06-16 10:14:22]   Appended 80 lines to final.txt
+[2026-06-16 10:14:22] [276/976] colo202303032
+[2026-06-16 10:14:22]   Converting: colo202303032.pdf
+[2026-06-16 10:14:48]   Appended 75 lines to final.txt
+[2026-06-16 10:14:48] [277/976] colo202303036
+[2026-06-16 10:14:48]   Converting: colo202303036.pdf
+[2026-06-16 10:15:16]   Appended 37 lines to final.txt
+[2026-06-16 10:15:16] [278/976] colo202303052
+[2026-06-16 10:15:16]   Converting: colo202303052.pdf
+[2026-06-16 10:15:47]   Appended 29 lines to final.txt
+[2026-06-16 10:15:47] [279/976] colo202303057
+[2026-06-16 10:15:47]   Converting: colo202303057.pdf
+[2026-06-16 10:16:15]   Appended 77 lines to final.txt
+[2026-06-16 10:16:15] [280/976] colo202304027
+[2026-06-16 10:16:15]   Converting: colo202304027.pdf
+[2026-06-16 10:16:48]   Appended 69 lines to final.txt
+[2026-06-16 10:16:48] [281/976] colo202304029
+[2026-06-16 10:16:48]   Converting: colo202304029.pdf
+[2026-06-16 10:17:29]   Appended 44 lines to final.txt
+[2026-06-16 10:17:29] [282/976] colo202304030
+[2026-06-16 10:17:29]   Converting: colo202304030.pdf
+[2026-06-16 10:18:01]   Appended 47 lines to final.txt
+[2026-06-16 10:18:01] [283/976] colo202304033
+[2026-06-16 10:18:01]   Converting: colo202304033.pdf
+[2026-06-16 10:18:35]   Appended 41 lines to final.txt
+[2026-06-16 10:18:35] [284/976] colo202304073
+[2026-06-16 10:18:35]   Converting: colo202304073.pdf
+[2026-06-16 10:19:10]   Appended 38 lines to final.txt
+[2026-06-16 10:19:10] [285/976] colo202305021
+[2026-06-16 10:19:10]   Converting: colo202305021.pdf
+[2026-06-16 10:19:46]   Appended 40 lines to final.txt
+[2026-06-16 10:19:46] [286/976] colo202305027
+[2026-06-16 10:19:46]   Converting: colo202305027.pdf
+[2026-06-16 10:20:15]   Appended 45 lines to final.txt
+[2026-06-16 10:20:15] [287/976] colo202305028
+[2026-06-16 10:20:15]   Converting: colo202305028.pdf
+[2026-06-16 10:20:45]   Appended 49 lines to final.txt
+[2026-06-16 10:20:45] [288/976] colo202305047
+[2026-06-16 10:20:45]   Converting: colo202305047.pdf
+[2026-06-16 10:21:17]   Appended 56 lines to final.txt
+[2026-06-16 10:21:17] [289/976] colo202305057
+[2026-06-16 10:21:17]   Converting: colo202305057.pdf
+[2026-06-16 10:21:45]   Appended 71 lines to final.txt
+[2026-06-16 10:21:45] [290/976] colo202306021
+[2026-06-16 10:21:45]   Converting: colo202306021.pdf
+[2026-06-16 10:22:12]   Appended 73 lines to final.txt
+[2026-06-16 10:22:12] [291/976] colo202306024
+[2026-06-16 10:22:12]   Converting: colo202306024.pdf
+[2026-06-16 10:22:47]   Appended 83 lines to final.txt
+[2026-06-16 10:22:47] [292/976] colo202306025
+[2026-06-16 10:22:47]   Converting: colo202306025.pdf
+[2026-06-16 10:23:17]   Appended 67 lines to final.txt
+[2026-06-16 10:23:17] [293/976] colo202306028
+[2026-06-16 10:23:17]   Converting: colo202306028.pdf
+[2026-06-16 10:23:45]   Appended 64 lines to final.txt
+[2026-06-16 10:23:45] [294/976] colo202307019
+[2026-06-16 10:23:45]   Converting: colo202307019.pdf
+[2026-06-16 10:24:13]   Appended 57 lines to final.txt
+[2026-06-16 10:24:13] [295/976] colo202307021
+[2026-06-16 10:24:13]   Converting: colo202307021.pdf
+[2026-06-16 10:24:44]   Appended 68 lines to final.txt
+[2026-06-16 10:24:44] [296/976] colo202307025
+[2026-06-16 10:24:44]   Converting: colo202307025.pdf
+[2026-06-16 10:25:17]   Appended 54 lines to final.txt
+[2026-06-16 10:25:17] [297/976] colo202307029
+[2026-06-16 10:25:17]   Converting: colo202307029.pdf
+[2026-06-16 10:25:50]   Appended 66 lines to final.txt
+[2026-06-16 10:25:50] [298/976] colo202308019
+[2026-06-16 10:25:50]   Converting: colo202308019.pdf
+[2026-06-16 10:26:19]   Appended 57 lines to final.txt
+[2026-06-16 10:26:19] [299/976] colo202308023
+[2026-06-16 10:26:19]   Converting: colo202308023.pdf
+[2026-06-16 10:26:47]   Appended 59 lines to final.txt
+[2026-06-16 10:26:47] [300/976] colo202308024
+[2026-06-16 10:26:47]   Converting: colo202308024.pdf
+[2026-06-16 10:27:17]   Appended 67 lines to final.txt
+[2026-06-16 10:27:17] [301/976] colo202308026
+[2026-06-16 10:27:17]   Converting: colo202308026.pdf
+[2026-06-16 10:27:51]   Appended 42 lines to final.txt
+[2026-06-16 10:27:51] [302/976] colo202308036
+[2026-06-16 10:27:51]   Converting: colo202308036.pdf
+[2026-06-16 10:28:28]   Appended 49 lines to final.txt
+[2026-06-16 10:28:28] [303/976] colo202308052
+[2026-06-16 10:28:28]   Converting: colo202308052.pdf
+[2026-06-16 10:28:55]   Appended 59 lines to final.txt
+[2026-06-16 10:28:55] [304/976] colo202309017
+[2026-06-16 10:28:55]   Converting: colo202309017.pdf
+[2026-06-16 10:29:31]   Appended 68 lines to final.txt
+[2026-06-16 10:29:31] [305/976] colo202309029
+[2026-06-16 10:29:31]   Converting: colo202309029.pdf
+[2026-06-16 10:29:59]   Appended 42 lines to final.txt
+[2026-06-16 10:29:59] [306/976] colo202309034
+[2026-06-16 10:29:59]   Converting: colo202309034.pdf
+[2026-06-16 10:30:28]   Appended 68 lines to final.txt
+[2026-06-16 10:30:28] [307/976] colo202309035
+[2026-06-16 10:30:28]   Converting: colo202309035.pdf
+[2026-06-16 10:31:00]   Appended 54 lines to final.txt
+[2026-06-16 10:31:00] [308/976] colo202309037
+[2026-06-16 10:31:00]   Converting: colo202309037.pdf
+[2026-06-16 10:31:28]   Appended 54 lines to final.txt
+[2026-06-16 10:31:28] [309/976] colo202309038
+[2026-06-16 10:31:28]   Converting: colo202309038.pdf
+[2026-06-16 10:31:57]   Appended 61 lines to final.txt
+[2026-06-16 10:31:57] [310/976] colo202310015
+[2026-06-16 10:31:57]   Converting: colo202310015.pdf
+[2026-06-16 10:32:23]   Appended 75 lines to final.txt
+[2026-06-16 10:32:23] [311/976] colo202310022
+[2026-06-16 10:32:23]   Converting: colo202310022.pdf
+[2026-06-16 10:32:54]   Appended 57 lines to final.txt
+[2026-06-16 10:32:54] [312/976] colo202310023
+[2026-06-16 10:32:54]   Converting: colo202310023.pdf
+[2026-06-16 10:33:22]   Appended 91 lines to final.txt
+[2026-06-16 10:33:22] [313/976] colo202310025
+[2026-06-16 10:33:22]   Converting: colo202310025.pdf
+[2026-06-16 10:33:48]   Appended 32 lines to final.txt
+[2026-06-16 10:33:48] [314/976] colo202310027
+[2026-06-16 10:33:48]   Converting: colo202310027.pdf
+[2026-06-16 10:34:15]   Appended 72 lines to final.txt
+[2026-06-16 10:34:15] [315/976] colo202310028
+[2026-06-16 10:34:15]   Converting: colo202310028.pdf
+[2026-06-16 10:34:45]   Appended 34 lines to final.txt
+[2026-06-16 10:34:45] [316/976] colo202310034
+[2026-06-16 10:34:45]   Converting: colo202310034.pdf
+[2026-06-16 10:35:19]   Appended 44 lines to final.txt
+[2026-06-16 10:35:19] [317/976] colo202310055
+[2026-06-16 10:35:19]   Converting: colo202310055.pdf
+[2026-06-16 10:35:48]   Appended 68 lines to final.txt
+[2026-06-16 10:35:48] [318/976] colo202310066
+[2026-06-16 10:35:48]   Converting: colo202310066.pdf
+[2026-06-16 10:36:27]   Appended 47 lines to final.txt
+[2026-06-16 10:36:27] [319/976] colo202311017
+[2026-06-16 10:36:27]   Converting: colo202311017.pdf
+[2026-06-16 10:36:53]   Appended 43 lines to final.txt
+[2026-06-16 10:36:53] [320/976] colo202311020
+[2026-06-16 10:36:53]   Converting: colo202311020.pdf
+[2026-06-16 10:37:28]   Appended 40 lines to final.txt
+[2026-06-16 10:37:28] [321/976] colo202311022
+[2026-06-16 10:37:28]   Converting: colo202311022.pdf
+[2026-06-16 10:38:05]   Appended 53 lines to final.txt
+[2026-06-16 10:38:05] [322/976] colo202311024
+[2026-06-16 10:38:05]   Converting: colo202311024.pdf
+[2026-06-16 10:38:41]   Appended 54 lines to final.txt
+[2026-06-16 10:38:41] [323/976] colo202311025
+[2026-06-16 10:38:41]   Converting: colo202311025.pdf
+[2026-06-16 10:39:09]   Appended 55 lines to final.txt
+[2026-06-16 10:39:09] [324/976] colo202311027
+[2026-06-16 10:39:09]   Converting: colo202311027.pdf
+[2026-06-16 10:39:42]   Appended 47 lines to final.txt
+[2026-06-16 10:39:42] [325/976] colo202311050
+[2026-06-16 10:39:42]   Converting: colo202311050.pdf
+[2026-06-16 10:40:13]   Appended 33 lines to final.txt
+[2026-06-16 10:40:13] [326/976] colo202311059
+[2026-06-16 10:40:13]   Converting: colo202311059.pdf
+[2026-06-16 10:40:45]   Appended 37 lines to final.txt
+[2026-06-16 10:40:45] [327/976] colo202311060
+[2026-06-16 10:40:45]   Converting: colo202311060.pdf
+[2026-06-16 10:41:12]   Appended 45 lines to final.txt
+[2026-06-16 10:41:12] [328/976] colo202311069
+[2026-06-16 10:41:12]   Converting: colo202311069.pdf
+[2026-06-16 10:41:40]   Appended 83 lines to final.txt
+[2026-06-16 10:41:40] [329/976] colo202312012
+[2026-06-16 10:41:40]   Converting: colo202312012.pdf
+[2026-06-16 10:42:12]   Appended 79 lines to final.txt
+[2026-06-16 10:42:12] [330/976] colo202312022
+[2026-06-16 10:42:12]   Converting: colo202312022.pdf
+[2026-06-16 10:42:39]   Appended 41 lines to final.txt
+[2026-06-16 10:42:39] [331/976] colo202312025
+[2026-06-16 10:42:39]   Converting: colo202312025.pdf
+[2026-06-16 10:43:06]   Appended 59 lines to final.txt
+[2026-06-16 10:43:06] [332/976] colo202312026
+[2026-06-16 10:43:06]   Converting: colo202312026.pdf
+[2026-06-16 10:43:42]   Appended 41 lines to final.txt
+[2026-06-16 10:43:42] [333/976] colo202312031
+[2026-06-16 10:43:42]   Converting: colo202312031.pdf
+[2026-06-16 10:44:09]   Appended 45 lines to final.txt
+[2026-06-16 10:44:09] [334/976] colo202312045
+[2026-06-16 10:44:09]   Converting: colo202312045.pdf
+[2026-06-16 10:44:51]   Appended 38 lines to final.txt
+[2026-06-16 10:44:51] [335/976] colo202312060
+[2026-06-16 10:44:51]   Converting: colo202312060.pdf
+[2026-06-16 10:45:23]   Appended 36 lines to final.txt
+[2026-06-16 10:45:23] [336/976] colo202312071
+[2026-06-16 10:45:23]   Converting: colo202312071.pdf
+[2026-06-16 10:45:57]   Appended 31 lines to final.txt
+[2026-06-16 10:45:57] [337/976] colo202313001
+[2026-06-16 10:45:57]   Converting: colo202313001.pdf
+[2026-06-16 10:46:24]   Appended 82 lines to final.txt
+[2026-06-16 10:46:24] [338/976] colo202313030
+[2026-06-16 10:46:24]   Converting: colo202313030.pdf
+[2026-06-16 10:46:59]   Appended 52 lines to final.txt
+[2026-06-16 10:46:59] [339/976] colo202313031
+[2026-06-16 10:46:59]   Converting: colo202313031.pdf
+[2026-06-16 10:47:32]   Appended 36 lines to final.txt
+[2026-06-16 10:47:32] [340/976] colo202313033
+[2026-06-16 10:47:32]   Converting: colo202313033.pdf
+[2026-06-16 10:48:02]   Appended 45 lines to final.txt
+[2026-06-16 10:48:02] [341/976] colo202313047
+[2026-06-16 10:48:02]   Converting: colo202313047.pdf
+[2026-06-16 10:48:36]   Appended 30 lines to final.txt
+[2026-06-16 10:48:36] [342/976] colo202313071
+[2026-06-16 10:48:36]   Converting: colo202313071.pdf
+[2026-06-16 10:49:07]   Appended 45 lines to final.txt
+[2026-06-16 10:49:07] [343/976] colo202314004
+[2026-06-16 10:49:07]   Converting: colo202314004.pdf
+[2026-06-16 10:49:34]   Appended 51 lines to final.txt
+[2026-06-16 10:49:34] [344/976] colo202314014
+[2026-06-16 10:49:34]   Converting: colo202314014.pdf
+[2026-06-16 10:50:06]   Appended 50 lines to final.txt
+[2026-06-16 10:50:06] [345/976] colo202314016
+[2026-06-16 10:50:06]   Converting: colo202314016.pdf
+[2026-06-16 10:50:33]   Appended 50 lines to final.txt
+[2026-06-16 10:50:33] [346/976] colo202314019
+[2026-06-16 10:50:33]   Converting: colo202314019.pdf
+[2026-06-16 10:51:05]   Appended 57 lines to final.txt
+[2026-06-16 10:51:05] [347/976] colo202314021
+[2026-06-16 10:51:05]   Converting: colo202314021.pdf
+[2026-06-16 10:51:31]   Appended 65 lines to final.txt
+[2026-06-16 10:51:31] [348/976] colo202314022
+[2026-06-16 10:51:31]   Converting: colo202314022.pdf
+[2026-06-16 10:52:00]   Appended 50 lines to final.txt
+[2026-06-16 10:52:00] [349/976] colo202314056
+[2026-06-16 10:52:00]   Converting: colo202314056.pdf
+[2026-06-16 10:52:38]   Appended 29 lines to final.txt
+[2026-06-16 10:52:38] [350/976] colo202314070
+[2026-06-16 10:52:38]   Converting: colo202314070.pdf
+[2026-06-16 10:53:11]   Appended 28 lines to final.txt
+[2026-06-16 10:53:11] [351/976] colo202315023
+[2026-06-16 10:53:11]   Converting: colo202315023.pdf
+[2026-06-16 10:53:46]   Appended 47 lines to final.txt
+[2026-06-16 10:53:46] [352/976] colo202315025
+[2026-06-16 10:53:46]   Converting: colo202315025.pdf
+[2026-06-16 10:54:17]   Appended 46 lines to final.txt
+[2026-06-16 10:54:17] [353/976] colo202315029
+[2026-06-16 10:54:17]   Converting: colo202315029.pdf
+[2026-06-16 10:54:49]   Appended 73 lines to final.txt
+[2026-06-16 10:54:49] [354/976] colo202316025
+[2026-06-16 10:54:49]   Converting: colo202316025.pdf
+[2026-06-16 10:55:19]   Appended 63 lines to final.txt
+[2026-06-16 10:55:19] [355/976] colo202316028
+[2026-06-16 10:55:19]   Converting: colo202316028.pdf
+[2026-06-16 10:55:50]   Appended 27 lines to final.txt
+[2026-06-16 10:55:50] [356/976] colo202317025
+[2026-06-16 10:55:50]   Converting: colo202317025.pdf
+[2026-06-16 10:56:17]   Appended 53 lines to final.txt
+[2026-06-16 10:56:17] [357/976] colo202317028
+[2026-06-16 10:56:17]   Converting: colo202317028.pdf
+[2026-06-16 10:56:50]   Appended 43 lines to final.txt
+[2026-06-16 10:56:50] [358/976] colo202318024
+[2026-06-16 10:56:50]   Converting: colo202318024.pdf
+[2026-06-16 10:57:22]   Appended 48 lines to final.txt
+[2026-06-16 10:57:22] [359/976] colo202318025
+[2026-06-16 10:57:22]   Converting: colo202318025.pdf
+[2026-06-16 10:57:51]   Appended 67 lines to final.txt
+[2026-06-16 10:57:51] [360/976] colo202318046
+[2026-06-16 10:57:51]   Converting: colo202318046.pdf
+[2026-06-16 10:58:21]   Appended 68 lines to final.txt
+[2026-06-16 10:58:21] [361/976] colo202318065
+[2026-06-16 10:58:21]   Converting: colo202318065.pdf
