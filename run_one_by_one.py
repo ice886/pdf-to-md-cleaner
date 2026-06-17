@@ -7,6 +7,7 @@
 
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -238,6 +239,11 @@ def main():
         if not lines:
             log(f"  No content after cleaning")
             mark_done(name)
+            # 删除中间 magic-pdf 目录
+            magic_pdf_dir = os.path.join(MINERU_OUTPUT_DIR, name)
+            if os.path.isdir(magic_pdf_dir):
+                shutil.rmtree(magic_pdf_dir)
+                log(f"  Cleaned magic-pdf/{name}")
             continue
 
         with open(FINAL_OUTPUT, "a", encoding="utf-8") as f:
@@ -246,6 +252,12 @@ def main():
 
         log(f"  Appended {len(lines)} lines to final.txt")
         mark_done(name)
+
+        # 删除中间 magic-pdf 目录，释放磁盘空间
+        magic_pdf_dir = os.path.join(MINERU_OUTPUT_DIR, name)
+        if os.path.isdir(magic_pdf_dir):
+            shutil.rmtree(magic_pdf_dir)
+            log(f"  Cleaned magic-pdf/{name}")
 
     log("All done.")
 
