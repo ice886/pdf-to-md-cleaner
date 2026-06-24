@@ -1,4 +1,8 @@
-output/magic-pdf/
-pdf_input/
+output/
+pdf_input/*.pdf
 pipeline.log
 .DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.envrc
