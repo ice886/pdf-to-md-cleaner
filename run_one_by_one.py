@@ -64,7 +64,6 @@ def convert_pdf(pdf_path: str) -> str | None:
                     return os.path.join(root, f)
 
     cmd = [
-        "conda", "run", "-n", "pdfmd", "--no-capture-output",
         "mineru",
         "-p", pdf_path,
         "-o", out_dir,
